@@ -119,6 +119,11 @@ def read_doc(path: Path) -> str:
 def main():
     files = sorted([*DATA.rglob("*.txt"), *DATA.rglob("*.pdf"),
                     *DATA.rglob("*.docx"), *DATA.rglob("*.doc")])
+    # В общем репозитории эти материалы относятся к работе Абрамова.
+    course_dir = DATA / "клинические_рекомендации"
+    files = [f for f in files
+             if f != course_dir / "Abramov_A_I_календарь_эпидсезона.txt"
+             and course_dir / "мои_данные" not in f.parents]
     if not files:
         print(f"В папке {DATA} не найдено ни одного .txt, .pdf, .docx или .doc — "
               f"положите документы и повторите.")
