@@ -1,0 +1,51 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local models
+models/
+*.gguf
+*.safetensors
+
+# Vector database
+chroma_db/
+data/vectors/
+*.npy
+
+# Original documentation
+*.chm
+*.CHM
+*.pak
+*.PAK
+data/raw/
+data/raw_chm/
+
+# Generated knowledge base
+data/processed/knowledge_base.jsonl
+data/processed/chunks.jsonl
+*.tmp
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+Thumbs.db
+.DS_Store
+
+InfoExpert_Treemap.html
+InfoExpert_Venn.html
+/InfoExpert_Heatmap.png
