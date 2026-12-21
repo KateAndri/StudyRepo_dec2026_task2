@@ -1,0 +1,1310 @@
+﻿id,title,text_length,code_count,table_count,image_count,link_count,internal_link_count,related_count,block_count,has_code,has_tables,has_images
+hc_0_255_need,Ожидалось значение в диапазоне от ... до ...,237,0,0,0,0,0,0,1,False,False,False
+hc_about_language,Внутренний язык,3169,0,0,0,26,26,12,7,False,False,False
+hc_accessdenied,Доступ запрещен,101,0,0,0,0,0,0,1,False,False,False
+hc_accesstolinedenied,Ошибка доступа к строке номер ...,103,0,0,0,1,1,0,1,False,False,False
+hc_accountextended,Расширения для работы с бухгалтерией,1263,0,2,0,13,10,0,4,False,True,False
+hc_accounthavesubs,Счет ... имеет субсчета или статья ... имеет субстатьи,298,0,0,0,4,3,0,3,False,False,False
+hc_accountidentexs,Для счета ... определен идентификатор .... Для ссылки на счет лучше использовать его,337,0,0,0,1,0,0,2,False,False,False
+hc_accountnumex,Код счета во внутреннем языке,4110,7,0,0,24,16,1,30,True,False,False
+hc_analiticcondition,Вычисление оборотов и остатков с условием,1944,0,0,1,10,7,3,8,False,False,True
+hc_analiticjournal,Журналы аналитики,7466,0,0,2,14,9,2,25,False,False,True
+hc_analiticnotfound,Счет ... не имеет аналитики по ...,299,0,0,0,1,0,0,2,False,False,False
+hc_arc,Утилита для работы с архивами,1845,0,0,0,6,5,4,9,False,False,False
+hc_arifmetic,Арифметические операторы,3084,5,2,2,34,26,0,24,True,True,True
+hc_arifmeticerror,Ошибка арифметики с плавающей точкой,282,1,0,0,0,0,0,3,True,False,False
+hc_arraygrid,Таблица редактора массива,2624,1,0,2,11,11,2,24,True,False,True
+hc_arrayneed,Ожидался массив,75,0,0,0,2,2,0,1,False,False,False
+hc_arrayonlyvarparam,Массив может быть только параметром-переменной,239,2,0,0,1,1,0,5,True,False,False
+hc_arrays,Массивы,3360,5,0,2,10,9,3,28,True,False,True
+hc_assign,Оператор присваивания,927,1,0,0,3,3,1,7,True,False,False
+hc_atr_color,атЦвет,748,1,0,0,3,2,2,6,True,False,False
+hc_atr_edin,атЕдиницы,282,1,0,0,1,1,1,5,True,False,False
+hc_atr_empty,атПусто,249,1,0,0,0,0,0,4,True,False,False
+hc_atr_extcols,атДопКолонки,602,1,0,0,3,3,1,10,True,False,False
+hc_atr_fix,атФиксировано,435,1,0,1,1,1,1,6,True,False,True
+hc_atr_fixcols,атФиксКолонки,418,1,0,0,2,2,1,5,True,False,False
+hc_atr_fon,атФон,327,1,0,0,2,2,2,6,True,False,False
+hc_atr_full,атПолныйВид,872,1,0,1,5,4,2,6,True,False,True
+hc_atr_group,атГруппа,583,1,0,0,4,4,0,6,True,False,False
+hc_atr_grouptitle,атЗаголовокГруппы,873,1,0,0,2,2,0,6,True,False,False
+hc_atr_hided,атСкрываемо,684,1,0,0,0,0,0,4,True,False,False
+hc_atr_hint,атПодсказка,485,1,0,0,2,2,0,5,True,False,False
+hc_atr_itog,атИтог,450,1,0,0,2,2,0,4,True,False,False
+hc_atr_justification,атВыравнивание,389,1,0,0,1,1,0,5,True,False,False
+hc_atr_lockret,атЗапретПерехода,265,1,0,0,3,3,0,4,True,False,False
+hc_atr_name,атНазвание,204,1,0,0,2,2,0,4,True,False,False
+hc_atr_nolines,атБезЛиний,184,1,0,0,1,1,1,5,True,False,False
+hc_atr_places,атТочность,341,1,0,1,5,5,4,6,True,False,True
+hc_atr_return,атВозврат,407,1,0,0,4,4,2,5,True,False,False
+hc_atr_returnbegin,атВозвратНач,337,1,0,0,1,1,0,5,True,False,False
+hc_atr_returnend,атВозвратКон,336,1,0,0,1,1,0,5,True,False,False
+hc_atr_section,атСекция,374,1,0,0,4,3,0,4,True,False,False
+hc_atr_status,атСтатус,445,1,0,0,2,2,0,5,True,False,False
+hc_atr_width,атШирина,614,1,0,0,3,3,1,7,True,False,False
+hc_atrc_color,атЦвет,690,1,0,0,2,2,2,6,True,False,False
+hc_atrc_drawbar,атГистограмма,250,1,0,0,0,0,0,4,True,False,False
+hc_atrc_edin,атЕдиницы,292,1,0,0,1,1,1,5,True,False,False
+hc_atrc_fon,атФон,565,1,0,0,2,2,2,6,True,False,False
+hc_atrc_font,атШрифт,251,1,0,0,1,1,0,5,True,False,False
+hc_atrc_hide,атСкрыта,342,1,0,0,1,1,0,8,True,False,False
+hc_atrc_hint,атПодсказка,308,1,0,0,1,1,0,5,True,False,False
+hc_atrc_justification,атВыравнивание,424,1,0,0,1,1,0,5,True,False,False
+hc_atrc_merge,атОбъединить,372,1,0,0,1,1,1,5,True,False,False
+hc_atrc_nolines,атБезЛиний,218,1,0,0,2,2,2,5,True,False,False
+hc_atrc_nosum,атНеСуммировать,226,1,0,0,0,0,0,4,True,False,False
+hc_atrc_places,атТочность,416,1,0,1,5,5,4,6,True,False,True
+hc_atrc_prefix,атПрефикс (ячейка),418,1,0,0,1,1,1,5,True,False,False
+hc_atrc_storno,атСторно,351,1,0,0,1,1,0,4,True,False,False
+hc_atrc_thisaccount,атЭтоСчет,253,1,0,0,0,0,0,4,True,False,False
+hc_atrc_thisbitmap,атЭтоРисунок,215,1,0,0,0,0,0,4,True,False,False
+hc_atrnelementcantdefined,Элементы массива и поля объектов не могут передаваться в выражение,306,2,0,0,1,1,0,4,True,False,False
+hc_atrnfirmunknown,"Неизвестна фирма, по которой надо делать проводки",274,0,0,0,3,1,0,2,False,False,False
+hc_atrnlimitarrayexceded,"Кол-во элементов массива, использующегося в операторе ИЗ внутри ЦИКЛ ПО ЖУРНАЛУ, не должно превышать 1500",297,0,0,0,3,3,0,2,False,False,False
+hc_atrnlimitarrayexceded_2,"Кол-во элементов массива, использующегося в операторе ИЗ внутри ЦИКЛ ПО ЖУРНАЛУ, может превысить 1500",346,0,0,0,3,3,0,2,False,False,False
+hc_attr_prefix,атПрефикс (строка/столбец),310,1,0,0,1,1,1,5,True,False,False
+hc_autoincrement,Автоинкремент,2937,1,0,2,12,11,2,13,True,False,True
+hc_badarrdef,Ошибочное задание массива,67,0,0,0,0,0,0,1,False,False,False
+hc_badattribcell,Неверный атрибут ячейки,118,0,0,0,4,4,0,1,False,False,False
+hc_badattribindex,Неверный атрибут строки/столбца,126,0,0,0,4,4,0,1,False,False,False
+hc_badbalanceprov,Недопустима проводка между балансовым и забалансовым счетом ... - ...,127,0,0,0,3,1,0,1,False,False,False
+hc_badcombinationjustifiction,Символ ... и ... не должны употребляться одновременно,160,0,0,0,1,1,0,1,False,False,False
+hc_badcommoncompile,Ошибка определения общих переменных,99,0,0,0,0,0,0,1,False,False,False
+hc_badconsterr,Ошибочная константа одного из типов: ...,224,1,0,0,1,1,0,3,True,False,False
+hc_baddate,Некорректная дата,71,0,0,0,1,1,0,1,False,False,False
+hc_baddialogdef,Ошибка определения диалога,90,0,0,0,0,0,0,1,False,False,False
+hc_badfldormth,Объект ... не имеет поля или метода ...,643,2,0,0,1,1,0,6,True,False,False
+hc_badfldruntime,Поле ... не является полем этого объекта,303,0,0,0,2,2,0,1,False,False,False
+hc_badfunc,Неверное описание обработчика ...,78,0,0,0,2,2,0,1,False,False,False
+hc_badfunctiondef,Ошибка определения функции,90,0,0,0,0,0,0,1,False,False,False
+hc_badhozlink,Журнал ... не может быть привязан к проводкам,193,0,0,0,1,1,0,1,False,False,False
+hc_badjournal,"Журнал ... не существует, либо не может быть открыт",104,0,0,0,0,0,0,1,False,False,False
+hc_badjustificationsymbol,Символ ... не определяет ни один из известных способов выравнивания,149,0,0,0,1,1,0,1,False,False,False
+hc_badkwuse,Неправильное использование ключевого слова ...,262,1,0,0,1,1,0,2,True,False,False
+hc_badlogargument,Недопустимый аргумент логарифма,49,0,0,0,1,1,0,1,False,False,False
+hc_badmacro,Выражение не имеет смысла в определении ...,225,0,0,0,0,0,0,1,False,False,False
+hc_badmacroorrekv,Неверный код определения или реквизита ...,144,0,0,0,0,0,0,1,False,False,False
+hc_badnotassign,Переменная еще не связана с конкретным журналом,89,0,0,0,1,1,0,1,False,False,False
+hc_badoperforproperty,Недопустимая операция над свойством,249,2,0,0,1,1,0,4,True,False,False
+hc_badsortfield,Сортировка по ... невозможна,324,1,0,0,1,1,0,5,True,False,False
+hc_badtime,Некорректное время,73,0,0,0,1,1,0,1,False,False,False
+hc_baduseextfiltererr,Ошибка использования сложного фильтра ...: журнал ... не встречается в выборке,451,0,0,0,3,3,0,2,False,False,False
+hc_baduselookupfield,Использование лукап-поля ... в условиях цикла может быть причиной низкого быстродействия,853,3,0,0,2,2,0,7,True,False,False
+hc_baduselookupfielderr,Лукап-поле ... нельзя использовать в условии,178,0,0,0,2,2,0,2,False,False,False
+hc_badusevisual,Метод ... должен вызываться внутри обработчика Вид журнала,171,0,0,0,4,4,0,1,False,False,False
+hc_badvar,Пустая строка не может быть именем переменной,127,1,0,0,1,1,0,3,True,False,False
+hc_badvars,Недопустимый [первый] символ ... в имени переменной,163,1,0,0,2,2,0,3,True,False,False
+hc_blankdir,Документы,2156,0,0,0,9,9,3,8,False,False,False
+hc_breakbookmark,Ошибка в цикле при позиционировании,226,0,0,0,1,0,0,1,False,False,False
+hc_buttondlg,Кнопка в диалоге,2553,0,2,7,8,8,1,41,False,True,True
+hc_calcdefines,Управление расчетом,348,0,0,0,2,2,0,4,False,False,False
+hc_callenable,ВЫЗВАТЬ_ИЗМЕНЕНИЕ,831,1,0,1,4,4,0,7,True,False,True
+hc_callmodifier,Модификаторы вызова,2372,2,0,0,8,7,0,17,True,False,False
+hc_cannotcopy,Неверная операция с ...,54,0,0,0,0,0,0,1,False,False,False
+hc_cannotdeletee,Невозможно ... запись пока она не считана из журнала,440,0,0,0,5,5,0,3,False,False,False
+hc_cannotdeletescet,Невозможно удалить счет ... т.к. он имеет субсчета,480,1,0,0,1,1,0,2,True,False,False
+hc_cannotdeletescet2,Невозможно удалить счет ... т.к. он участвует в проводках,258,0,0,0,2,2,0,1,False,False,False
+hc_cannotdeletescet3,"Невозможно удалить счет ... т.к. он заблокирован от изменения, Невозможно добавить субсчет, т.к. счет ... заблокирован от изменения",521,0,0,0,4,2,0,2,False,False,False
+hc_cannotopenfile,Невозможно открыть файл ...,379,0,0,0,1,1,0,2,False,False,False
+hc_cannotruntipop,Невозможно выполнить операцию ...,155,0,0,0,1,1,0,1,False,False,False
+hc_cannotsavevalueinfielderr,Невозможно сохранить значение ... поля ...,425,1,0,0,2,2,0,2,True,False,False
+hc_cannotseek,Невозможно перейти к записи N ...,223,0,0,0,6,6,0,2,False,False,False
+hc_cannotstartfrm,Невозможно запустить бланк ...,146,0,0,0,1,1,0,1,False,False,False
+hc_cannotstartrep,Невозможно запустить отчет ...,165,0,0,0,2,2,0,1,False,False,False
+hc_codeexample,Примеры,105,0,0,0,5,5,0,6,False,False,False
+hc_comment,Комментарии,626,1,0,0,0,0,0,5,True,False,False
+hc_commentnotcomplete,Комментарии не были завершены,156,0,0,0,0,0,0,1,False,False,False
+hc_common_ids,Общие переменные,74,0,0,0,1,1,0,1,False,False,False
+hc_common_index,Общие и глобальные массивы,2469,1,0,0,16,14,1,24,True,False,False
+hc_common_massives,Общие массивы,72,0,0,0,1,1,0,1,False,False,False
+hc_common_variable,Общие и глобальные переменные,2992,2,0,1,20,18,2,24,True,False,True
+hc_commondatas,Общие данные,1319,0,0,0,4,1,0,7,False,False,False
+hc_commonevents,Общие обработчики,2171,0,0,0,3,1,0,28,False,False,False
+hc_commoninfunc,Определение общего массива внутри функции,164,0,0,0,0,0,0,1,False,False,False
+hc_comparisonexpected,Ожидалось сравнение,272,2,0,0,1,1,0,5,True,False,False
+hc_conditionaggregateinsect,Значение агрегатной функции ... не может использоваться здесь,664,4,0,0,2,1,0,8,True,False,False
+hc_conditionexpected,Ожидалось условие,169,1,0,0,0,0,0,3,True,False,False
+hc_condmustsimple,В условии должен участвовать только один журнал,1479,5,0,0,7,7,0,11,True,False,False
+hc_conflictsquare,"Нельзя указывать перечисление полей ""[...]"" после задания условия принудительной выборки ""!""",211,0,0,0,0,0,0,1,False,False,False
+hc_connect,Базы данных,2904,0,0,1,10,3,1,13,False,False,True
+hc_const,Встроенные константы,218,0,0,0,4,1,0,8,False,False,False
+hc_const_algo,Константы: вид алгоритма,313,0,1,0,12,12,1,3,False,True,False
+hc_const_attr,Константы: атрибуты,128,0,0,0,6,6,2,3,False,False,False
+hc_const_color,Константы: цвета,375,0,1,0,3,3,3,3,False,True,False
+hc_const_cursor,Константы: вид курсора,258,0,1,0,1,1,1,3,False,True,False
+hc_const_params,Константы: параметры,101,0,0,0,1,1,1,3,False,False,False
+hc_constexpected,Ожидалась константа,322,2,0,0,1,1,0,5,True,False,False
+hc_constructorisnotmethod,Конструктор ... не может вызываться как метод,589,3,0,0,1,1,0,6,True,False,False
+hc_consts_barcode,Константы: типы штрихкодов,509,0,1,0,1,1,1,3,False,True,False
+hc_consts_detail,Константы: детализация,126,0,1,0,0,0,0,2,False,True,False
+hc_consts_fonttype,Константы: типы шрифтов,376,0,1,0,4,2,2,3,False,True,False
+hc_consts_grid,Константы: опции таблицы,654,0,1,0,3,3,3,4,False,True,False
+hc_consts_message,Константы: типы сообщений,253,0,1,0,3,3,3,3,False,True,False
+hc_consts_sign,Константы: параметры сертификата,645,0,1,0,5,4,4,3,False,True,False
+hc_contentsedit,Оглавления журналов,2765,0,0,1,7,6,0,9,False,False,True
+hc_continueerr,Ключевое слово ПРОДОЛЖИТЬ должно находиться внутри цикла,42,0,0,0,1,1,0,1,False,False,False
+hc_convertsystemerr,Строка содержит символ ... не поддерживаемый в указанной системе счисления,287,1,0,0,1,1,0,2,True,False,False
+hc_copyerror,Ошибка копирования объекта типа ...,226,0,0,0,1,0,0,1,False,False,False
+hc_cte,Обобщенные табличные выражения,2665,2,0,0,9,7,1,18,True,False,False
+hc_cur_current,ТЕКУЩАЯ,347,1,0,0,1,1,0,7,True,False,False
+hc_cur_eof,КОНЕЦ_ФАЙЛА,477,1,0,0,0,0,0,7,True,False,False
+hc_cur_first,ПЕРВАЯ,606,1,0,0,4,4,1,12,True,False,False
+hc_cur_next,СЛЕДУЮЩАЯ,816,1,0,0,2,2,0,10,True,False,False
+hc_cur_union,ОБЪЕДИНИТЬ,989,2,0,1,0,0,0,12,True,False,True
+hc_cursornotassigned,Курсор не определен,312,1,0,0,1,1,0,3,True,False,False
+hc_cursoruncompatibleerr,"Поле ... не содержится в курсоре ..., задающем групповой выбор",232,0,0,0,4,4,0,1,False,False,False
+hc_cycleinmacro,Циклическая ссылка в определении ...,125,0,1,0,0,0,0,3,False,True,False
+hc_data_types,Типы данных,3909,0,6,0,38,22,1,75,False,True,False
+hc_dbf_changed,ИЗМЕНЕНА,272,1,0,0,1,1,0,7,True,False,False
+hc_dbf_close,ЗАКРЫТЬ,345,1,0,0,1,1,1,8,True,False,False
+hc_dbf_count,ВСЕГО,306,1,0,0,1,1,1,8,True,False,False
+hc_dbf_create,СОЗДАТЬ,407,1,0,0,1,1,1,9,True,False,False
+hc_dbf_current,ТЕКУЩАЯ,197,1,0,0,1,1,1,8,True,False,False
+hc_dbf_del,УДАЛИТЬ,201,1,0,0,0,0,0,8,True,False,False
+hc_dbf_fieldcount,ВСЕГО_ПОЛЕЙ,275,1,0,0,3,3,1,7,True,False,False
+hc_dbf_fieldname,НАЗВ_ПОЛЯ,160,1,0,0,0,0,0,8,True,False,False
+hc_dbf_file,ФАЙЛ,229,1,0,0,0,0,0,7,True,False,False
+hc_dbf_fld,ПОЛЕ,463,1,0,0,2,2,1,9,True,False,False
+hc_dbf_goto,ПЕРЕЙТИ,248,0,0,0,1,1,1,6,False,False,False
+hc_dbf_load,СЧИТАТЬ,364,1,0,0,1,1,1,10,True,False,False
+hc_dbf_open,ОТКРЫТЬ,573,1,0,0,1,1,1,10,True,False,False
+hc_dbf_replace,ЗАМЕНИТЬ,409,1,0,0,1,1,1,8,True,False,False
+hc_dbf_save,ЗАПИСАТЬ,414,1,0,0,1,1,1,9,True,False,False
+hc_dbf_savefld,ЗАП_ПОЛЕ,1877,1,0,0,7,7,1,17,True,False,False
+hc_dbf_sort,СОРТИРОВКА,415,1,0,0,1,1,1,9,True,False,False
+hc_dbfgrid,Таблица редактора XML и DBF,1181,1,0,0,6,6,2,17,True,False,False
+hc_dbftypenotsupported,Файл DBF не поддерживает тип,265,0,0,0,0,0,0,1,False,False,False
+hc_debitcredittopic,Особенности работы со счетами и статьями,6596,8,0,2,17,12,3,37,True,False,True
+hc_debugger_breakpoints,Точки останова,1315,0,0,5,1,1,0,8,False,False,True
+hc_debugger_fldsvar,Значения переменных в коде,324,0,0,0,2,1,0,3,False,False,False
+hc_debugger_func,Специальные функции отладки,375,0,1,0,3,3,0,2,False,True,False
+hc_debugger_goto,Выполнение алгоритма до заданной строки,1129,0,0,2,1,1,0,4,False,False,True
+hc_debugger_main,Отладчик и профайлер,2744,0,1,3,16,15,0,23,False,True,True
+hc_debugger_msg,Остановка на диалогах,274,0,0,0,1,1,0,2,False,False,False
+hc_debugger_sql,Вывод SQL-запросов,991,0,0,1,2,2,0,5,False,False,True
+hc_debugger_stack,Стек вызовов,453,0,0,0,1,1,0,3,False,False,False
+hc_debugger_step,Пошаговая отладка,1670,0,0,4,2,2,0,8,False,False,True
+hc_debugger_var,Окно переменных,773,0,0,0,3,3,0,5,False,False,False
+hc_debugger_varbreakpoints,Отслеживание переменных,1470,0,0,2,3,1,0,11,False,False,True
+hc_debugmessage,Отладочное сообщение,87,0,0,0,1,1,0,1,False,False,False
+hc_defconst,Константы,1050,1,1,0,11,11,0,11,True,True,False
+hc_definenotcompleted,Незавершенная директива условной компиляции,104,0,0,0,1,1,0,1,False,False,False
+hc_definitions,Определения,1075,0,0,0,4,3,2,6,False,False,False
+hc_detailnotcompatible,Запись из журнала ... нельзя использовать как детализацию журнала ...,207,0,0,0,1,1,0,1,False,False,False
+hc_details,Показать в детализации,1731,0,0,2,3,3,2,8,False,False,True
+hc_developpermode,Режим разработчика,1209,0,0,0,8,6,0,13,False,False,False
+hc_diagram_pg_axis,Оси,978,0,0,0,0,0,0,14,False,False,False
+hc_diagram_pg_param,Параметры,1847,0,0,1,2,2,0,19,False,False,True
+hc_diagram_pg_series,Ряды,628,0,0,2,0,0,0,9,False,False,True
+hc_diagram_pg_type,Тип диаграммы,653,0,0,0,2,2,0,4,False,False,False
+hc_dialogs,Диалоги,3527,0,0,1,32,32,3,25,False,False,True
+hc_dialogsexample,Пример диалога,2523,0,0,0,4,4,2,60,False,False,False
+hc_directives,Директивы,1815,2,0,0,5,5,0,17,True,False,False
+hc_distribsdirectory,Структура каталога дистрибутивов,3216,0,0,1,4,4,2,25,False,False,True
+hc_distributive,Создание дистрибутива,7102,0,0,2,4,3,1,42,False,False,True
+hc_distributiveex,Структура архива обновления,3668,0,0,0,4,4,3,37,False,False,False
+hc_divisionbyzero,Деление на 0,54,0,0,0,0,0,0,1,False,False,False
+hc_doublicatefld,Повторяющееся имя графы ...,253,0,0,0,0,0,0,1,False,False,False
+hc_dualcycle,Запросы к базе внутри цикла по журналу или вложенные циклы по журналу могут стать причиной низкого быстродействия,997,2,0,0,4,4,1,6,True,False,False
+hc_dublicateoper,Повторяющаяся типовая операция ...,230,0,0,0,0,0,0,1,False,False,False
+hc_editcontents,Настройка оглавлений,1213,0,0,1,9,5,0,11,False,False,True
+hc_editcontentsdlg,Редактирование оглавления,5630,0,4,0,14,3,1,33,False,True,False
+hc_editdefinitions,Таблица определений,2750,0,0,0,10,6,0,19,False,False,False
+hc_editdefinitionschangesdlg,Изменение значения определения,946,0,0,0,3,2,1,7,False,False,False
+hc_editdefinitionsdlg,Настройка параметров определения,5116,0,1,1,14,10,1,33,False,True,True
+hc_editfield,Редактирование поля,7723,0,0,3,18,13,2,40,False,False,True
+hc_editformul,Редактор формул,10722,0,1,3,53,19,3,56,False,True,True
+hc_edithighlight,Редактирование подсветки,1219,2,0,0,5,5,3,8,True,False,False
+hc_editsets,Редактирование множеств,2100,0,0,1,12,5,0,9,False,False,True
+hc_editsetsitem,Редактирование элемента множества,1110,0,0,0,2,2,1,5,False,False,False
+hc_editsetsvault,Редактирование множества,519,0,0,0,2,2,1,3,False,False,False
+hc_empty,Пустое значение,972,0,2,1,2,2,1,8,False,True,True
+hc_emptydbf,В DBF-файле нет записей,208,0,0,0,3,3,0,1,False,False,False
+hc_emptyfldlist,В DBF-файле не задано ни одного поля,98,0,0,0,2,2,0,1,False,False,False
+hc_emptyjrn,Журнал пуст,263,1,0,0,4,4,0,2,True,False,False
+hc_emptykw,ПУСТО,37,0,0,0,2,2,1,1,False,False,False
+hc_emptysection,Пустая секция в конструкции ...,164,1,0,0,0,0,0,2,True,False,False
+hc_endoftext,Неожиданный конец формульного раздела,254,0,0,0,0,0,0,1,False,False,False
+hc_enterignore,"Бланк не имеет вводных граф, поэтому ВВЕСТИ будет проигнорировано",249,0,0,0,1,1,0,1,False,False,False
+hc_errgrouprecource,Группа не может содержать саму себя прямо или косвенно,1490,3,0,0,2,2,0,8,True,False,False
+hc_errinputgraphdup,Графа ввода ... повторяется несколько раз,160,0,0,0,0,0,0,1,False,False,False
+hc_errneedtreeview,Журнал ... не может быть привязан к проводкам,199,0,0,0,2,2,0,1,False,False,False
+hc_erroratinputfld,Ошибка во входном поле,240,0,0,0,1,1,0,1,False,False,False
+hc_errorcompile,Ошибка компиляции конструкции ...,235,0,0,0,0,0,0,1,False,False,False
+hc_errorcompilerdefine,Ошибочная директива условной компиляции,131,1,0,0,1,1,0,2,True,False,False
+hc_errorformul,Ошибка компиляции формульной части,55,0,0,0,0,0,0,1,False,False,False
+hc_errorfunc,Ошибка компиляции функции ...,170,0,0,0,0,0,0,1,False,False,False
+hc_errorfunccode,Ошибка создания кода используемых библиотечных функций,150,0,0,0,0,0,0,1,False,False,False
+hc_errorincallingfunc,Ошибка в вызываемой функции,322,0,0,0,1,0,0,2,False,False,False
+hc_errorinsort,Не удалось отсортировать DBF-файл,107,0,0,0,3,3,0,1,False,False,False
+hc_errorinsortfunc,Ошибка при вызове пользовательской функции сравнения,114,0,0,0,2,2,0,1,False,False,False
+hc_errors,Сообщения об ошибках,11545,0,0,0,265,263,0,271,False,False,False
+hc_errorsavefile,Ошибка записи фильтра,99,0,0,0,1,1,0,1,False,False,False
+hc_errorstackoverflow,Переполнение стека вычислений,978,2,0,1,0,0,0,7,True,False,True
+hc_errortoforeigndelete,Ошибка изменения данных. Надо удалить данные вручную,121,0,0,0,1,1,0,1,False,False,False
+hc_erroruses,Ошибка подключения библиотеки ...,121,0,0,0,0,0,0,1,False,False,False
+hc_etoerr,Оператор ЭТО может использоваться только для объектных переменных,98,0,0,0,0,0,0,1,False,False,False
+hc_exactdiapason,Возможный диапазон округления - от ... до ...,88,0,0,0,1,1,0,1,False,False,False
+hc_expectederr,"Ожидалось ""...""",62,0,0,0,0,0,0,1,False,False,False
+hc_expectedtypes,Ожидалось выражение одного из типов: ...,430,1,0,0,0,0,0,4,True,False,False
+hc_expectedvar,Ожидалась переменная,379,2,0,0,2,2,0,6,True,False,False
+hc_expectedvtypes,Ожидалась переменная одного из типов: ...,294,1,0,0,0,0,0,5,True,False,False
+hc_exportjrnerr,Ошибка экспорта журнала,171,0,0,0,2,2,0,1,False,False,False
+hc_expressions,Выражения и операции,1998,0,6,0,10,5,0,18,False,True,False
+hc_extract,Выгрузка модуля,3141,0,0,0,5,2,1,15,False,False,False
+hc_fieldconflict,"Конфликт между полем ... объекта ... и идентификатором ..., известным как ...",950,1,0,0,5,5,0,8,True,False,False
+hc_fieldnotreading,Поле ... не считывается при выполнении цикла,1541,5,0,0,2,2,0,13,True,False,False
+hc_file_close,ЗАКРЫТЬ,185,1,0,0,0,0,0,7,True,False,False
+hc_file_create,СОЗДАТЬ,824,1,0,0,7,6,0,10,True,False,False
+hc_file_create_2,ДОБАВИТЬ,549,1,0,0,2,1,0,9,True,False,False
+hc_file_end,КОНЕЦ_ФАЙЛА,414,1,0,0,0,0,0,7,True,False,False
+hc_file_file,ФАЙЛ,123,1,0,0,0,0,0,7,True,False,False
+hc_file_flush,СБРОС,367,1,0,0,0,0,0,7,True,False,False
+hc_file_open,ОТКРЫТЬ,419,1,0,0,2,1,0,9,True,False,False
+hc_file_read,СЧИТАТЬ,286,1,0,0,1,1,1,8,True,False,False
+hc_file_readall,СЧИТАТЬ_ВСЕ,678,1,0,0,3,3,1,8,True,False,False
+hc_file_readraw,СЧИТАТЬ_ДАННЫЕ,235,1,0,0,2,2,1,8,True,False,False
+hc_file_readword,СЧИТАТЬ_СЛОВО,851,1,0,0,3,3,1,10,True,False,False
+hc_file_save,ЗАПИСАТЬ,621,1,0,0,0,0,0,10,True,False,False
+hc_file_saveraw,ЗАПИСАТЬ_ДАННЫЕ,288,1,0,0,2,2,1,9,True,False,False
+hc_file_size,РАЗМЕР,131,1,0,0,0,0,0,7,True,False,False
+hc_file_size_2,КОДИРОВКА,143,1,0,0,1,1,0,7,True,False,False
+hc_filemarker,Файлы-маркеры,5732,0,0,2,3,3,2,34,False,False,True
+hc_filenotopen,Файл не был открыт,119,0,0,0,4,4,0,1,False,False,False
+hc_filenotrenameinsrverr,"Источник и приемник должны одновременно определять локальный файл, файл в базе данных или в Интернете",763,2,0,0,3,3,0,9,True,False,False
+hc_filetype,Типы файлов программы,1033,0,5,0,1,1,0,11,False,True,False
+hc_filtcondition,УСЛОВИЕ,634,2,0,0,2,2,0,10,True,False,False
+hc_filtconditionexpr,УСЛОВИЕ_ВЫРАЖЕНИЕ,1157,1,0,1,2,2,1,13,True,False,True
+hc_filtcondstrong,Слишком сложная маска счета,1060,2,0,0,5,4,1,7,True,False,False
+hc_filtera_apply,ПРИМЕНИТЬ,893,1,0,1,3,0,0,9,True,False,True
+hc_filtera_edit,РЕДАКТИРОВАТЬ,371,1,0,0,2,0,0,8,True,False,False
+hc_filtera_havecondition,ЕСТЬ_УСЛОВИЕ,237,1,0,0,0,0,0,7,True,False,False
+hc_filtera_reset,СБРОС,371,1,0,0,0,0,0,7,True,False,False
+hc_filtera_sort,СОРТИРОВКА,980,2,0,1,1,1,0,11,True,False,True
+hc_filternotfound,Фильтр ... не найден,84,0,0,0,2,2,0,1,False,False,False
+hc_filtread,СЧИТАТЬ,1119,1,0,2,2,0,0,10,True,False,True
+hc_filtreadsort,СЧИТАТЬ_СОРТИРОВКУ,710,1,0,1,0,0,0,8,True,False,True
+hc_firebird,Сервер Firebird,9174,0,0,0,0,0,0,42,False,False,False
+hc_firstreport,Простейший отчет,1714,0,0,1,7,6,1,13,False,False,True
+hc_fldlistbutnovar,Не имеет смысла указывать здесь список полей - журнал не имеет итерационной переменной,324,1,0,0,1,0,0,4,True,False,False
+hc_fldnotinexpression,Поле ... должно входить в выражение простым образом или быть аргументом функции сервера,478,1,0,0,1,1,0,2,True,False,False
+hc_flt_save_det,ЗАП_ДЕТАЛЬ,1149,1,0,0,0,0,0,8,True,False,False
+hc_fmtselectval,Графа выбора вариантов,1478,0,0,4,6,6,2,27,False,False,True
+hc_font_read,СЧИТАТЬ,195,1,0,0,1,1,0,7,True,False,False
+hc_font_stringsize,ШИРИНА_СТРОКИ,845,1,0,1,2,2,0,10,True,False,True
+hc_formalgrammar,Формальный синтаксис,645,0,0,0,0,0,0,11,False,False,False
+hc_formatreadparamerr,Число параметров ... не равно числу шаблонов ...,263,0,0,0,1,1,0,2,False,False,False
+hc_formnotfound,Бланк ... не существует,121,0,0,0,1,1,0,1,False,False,False
+hc_formscopy,"Создание копии бланка, отчета",1669,0,0,0,6,5,1,9,False,False,False
+hc_formshandle,"Заголовок бланка, отчета",1931,0,0,0,6,4,0,13,False,False,False
+hc_frm_add,Добавление нового элемента бланка,1328,0,0,1,3,3,0,13,False,False,True
+hc_frm_archerror,Ошибки при изменении структуры архива,1185,0,0,0,6,6,0,7,False,False,False
+hc_frm_break,Разрыв страницы,1566,0,0,1,6,6,5,10,False,False,True
+hc_frm_buttons,Кнопка,515,0,0,0,4,4,2,4,False,False,False
+hc_frm_chart,Диаграмма в бланке,1345,0,0,0,8,6,1,11,False,False,False
+hc_frm_check,Опция,607,0,0,0,4,3,1,4,False,False,False
+hc_frm_chg,Изменение параметров элемента бланка,1042,0,0,2,11,11,0,20,False,False,True
+hc_frm_codebar,Штрихкод,693,0,0,0,3,3,2,4,False,False,False
+hc_frm_customprocessing,Настраиваемая обработка,3396,4,0,0,1,0,0,15,True,False,False
+hc_frm_debuginfo,Отладочная информация,542,0,0,0,3,1,1,4,False,False,False
+hc_frm_del,Удаление элемента из бланка,573,0,0,2,0,0,0,8,False,False,True
+hc_frm_elementtable,Таблица элементов,3704,0,0,1,14,9,0,19,False,False,True
+hc_frm_example,Пример бланка,7624,0,0,1,3,3,0,141,False,False,True
+hc_frm_farc,Журнал,2907,0,0,0,14,9,1,14,False,False,False
+hc_frm_fcommon,Заголовок,1859,0,0,0,3,2,0,11,False,False,False
+hc_frm_ffont,Шрифты,1993,0,0,3,4,3,0,11,False,False,True
+hc_frm_foptions,Опции,1310,0,0,0,5,3,0,6,False,False,False
+hc_frm_formats,Числа и даты,940,0,0,0,2,0,0,6,False,False,False
+hc_frm_formuls,Расчетная часть бланка,4041,2,0,2,13,11,5,25,True,False,True
+hc_frm_gpfont,Шрифт,811,0,0,1,3,3,1,6,False,False,True
+hc_frm_gpopt,Опции,5095,0,2,0,9,6,0,25,False,True,False
+hc_frm_gprnd,Выравнивание,1288,0,0,0,0,0,0,8,False,False,False
+hc_frm_graph,Графа,1404,0,0,0,5,3,3,5,False,False,False
+hc_frm_img,Рисунок,702,0,0,0,2,2,2,4,False,False,False
+hc_frm_importexcel,Импорт бланка из Excel,1444,0,0,0,5,4,0,11,False,False,False
+hc_frm_importword,Импорт бланка из Word,2243,0,0,1,5,4,0,15,False,False,True
+hc_frm_main,Редактор бланков,5096,0,1,2,48,37,5,39,False,True,True
+hc_frm_noprintarea,Непечатная область,1143,0,0,0,5,4,1,7,False,False,False
+hc_frm_paint,Рисование линий,818,0,0,0,3,3,0,6,False,False,False
+hc_frm_pbmp,Параметры рисунка,3067,0,0,3,3,3,0,27,False,False,True
+hc_frm_pbutton,Параметры кнопки,1932,0,0,0,6,6,1,13,False,False,False
+hc_frm_pcheck,Параметры опции,2612,0,0,0,6,5,0,13,False,False,False
+hc_frm_pcodebar,Параметры штрихкода,1359,0,0,0,4,4,0,11,False,False,False
+hc_frm_pg_grapha,Графа,4250,0,0,0,10,8,3,21,False,False,False
+hc_frm_pgrapha,Параметры графы,227,0,0,0,5,5,0,5,False,False,False
+hc_frm_pnoprintarea,Параметры непечатной области,196,0,0,0,0,0,0,1,False,False,False
+hc_frm_pqrcode,Параметры QR-кода,1179,0,0,0,3,3,0,8,False,False,False
+hc_frm_prama,Параметры рамки,935,0,0,0,2,1,0,5,False,False,False
+hc_frm_prazd,Параметры разрыва страницы,2137,0,0,0,2,2,0,11,False,False,False
+hc_frm_printsections,Шапка и подвал,2012,0,2,2,6,5,2,17,False,True,True
+hc_frm_prop,Параметры бланка,428,0,0,0,7,7,0,7,False,False,False
+hc_frm_prot,Блокировка бланка,1788,0,0,0,0,0,0,14,False,False,False
+hc_frm_qrcode,QR-код,514,0,0,0,2,2,2,3,False,False,False
+hc_frm_rama,Рамка,983,0,0,0,5,5,2,6,False,False,False
+hc_frm_run,Заполнение бланка,4850,0,0,5,19,2,0,35,False,False,True
+hc_frm_section,Секция,3752,0,1,1,26,25,1,17,False,True,True
+hc_frm_sel,Выбор бланка,3536,0,0,2,15,7,1,18,False,False,True
+hc_frm_sel_view,Выбор бланка,4690,0,1,8,8,4,1,21,False,True,True
+hc_frm_status,Строка статуса редактора,2361,0,0,1,3,3,0,12,False,False,True
+hc_frm_testfill,Тестовое заполнение,466,0,0,0,2,0,0,2,False,False,False
+hc_frmpsection,Параметры секции,205,0,0,0,2,2,0,2,False,False,False
+hc_frmsize,Перемещение и изменение размеров элемента бланка,2371,0,0,1,2,0,0,18,False,False,True
+hc_funcerr,Ошибка при вызове функции ...,151,0,0,0,1,0,0,1,False,False,False
+hc_funcinfunc,Определение функции внутри функции,228,0,0,0,0,0,0,1,False,False,False
+hc_funcnameneed,Ожидалось название функции,453,1,0,0,5,5,0,4,True,False,False
+hc_funcnotavailable,Функция ... недоступна в ...,203,0,0,0,3,3,0,3,False,False,False
+hc_funcnotreturn,Функция ... не возвращает результат,465,3,0,0,0,0,0,7,True,False,False
+hc_functionnotfound,Пользовательская функция ... не найдена,89,0,0,0,0,0,0,1,False,False,False
+hc_functionnotreturn,Функция ... может не вернуть результат,831,2,0,0,3,3,0,6,True,False,False
+hc_functions,Пользовательские функции,2521,1,0,1,20,20,2,15,True,False,True
+hc_functions_group,Встроенные функции,29256,0,15,1,519,466,16,59,False,True,True
+hc_funcuse,Рекурсия при вызове функций,531,1,0,0,3,3,0,4,True,False,False
+hc_gfx_addvalue,ДОБАВИТЬ_ЗНАЧЕНИЕ,853,2,0,0,0,0,0,13,True,False,False
+hc_gfx_reset,СБРОС_ЗНАЧЕНИЙ,332,1,0,0,1,1,0,7,True,False,False
+hc_gfx_x_name,ПОДПИСЬ,614,1,0,0,2,2,1,9,True,False,False
+hc_goto,Переход к строке,499,0,0,0,1,0,0,4,False,False,False
+hc_grapha_func,Графа с вызовом функции,1497,0,1,1,14,14,1,13,False,True,True
+hc_grapha_func_list,Список,3743,6,0,2,10,10,1,34,True,False,True
+hc_grapha_func_pick,Диалог выбора,3634,1,4,10,6,5,0,34,True,True,True
+hc_graphs_dbf,Графа с выбором из XML и DBF,1025,0,2,5,4,4,2,14,False,True,True
+hc_graphs_html,Графа с текстом HTML,1760,0,0,2,5,5,1,18,False,False,True
+hc_graphs_jrn,Графа с подстановкой поля журнала,1803,0,3,7,5,4,0,20,False,True,True
+hc_graphs_sets,Графа с выбором из списка,3494,0,4,8,8,6,0,34,False,True,True
+hc_groupsel,Режим группового выбора,1717,0,0,0,9,7,1,7,False,False,False
+hc_helpsystem,Подключение файла справки,1248,0,0,0,9,1,0,20,False,False,False
+hc_html,Веб-страницы,3796,5,2,0,11,8,3,38,True,True,False
+hc_identexist,Повторяющийся идентификатор ...,707,0,0,0,0,0,0,1,False,False,False
+hc_identifier,Идентификаторы,1029,0,0,1,17,17,4,7,False,False,True
+hc_identifier_not,Идентификатор ... не является ...,334,1,0,0,0,0,0,2,True,False,False
+hc_if_abs,АБС,245,1,0,0,0,0,0,9,True,False,False
+hc_if_accaccessconvert,СЧЕТ_СКРЫТЬ_ДОСТУП,629,1,0,0,1,0,0,9,True,False,False
+hc_if_accbudjetconvert,СЧЕТ_БЮДЖЕТ,291,1,0,0,1,0,0,9,True,False,False
+hc_if_addaccount,ДОБАВИТЬ_СЧЕТ,1641,1,0,0,3,3,2,14,True,False,False
+hc_if_addanal,ДОБАВИТЬ_АНАЛИТИКУ,1459,1,0,1,4,4,2,13,True,False,True
+hc_if_addishost,ЗАП_ИСХ_ОСТ,1119,1,0,0,7,5,4,13,True,False,False
+hc_if_addishostgroup,ЗАП_ИСХ_ОСТ_ГР,119,0,0,0,2,2,0,2,False,False,False
+hc_if_addlink,ДОБАВИТЬ_СВЯЗЬ,809,1,0,0,6,5,0,11,True,False,False
+hc_if_addlinkgroup,ДОБАВИТЬ_СВЯЗЬ_ГР,125,0,0,0,2,2,0,2,False,False,False
+hc_if_addtoprotocol,ДОБАВИТЬ_В_ПРОТОКОЛ,1527,1,0,0,1,1,0,11,True,False,False
+hc_if_algorithm,АЛГОРИТМ,426,1,0,0,1,1,0,7,True,False,False
+hc_if_altprint,АЛЬТЕРНАТИВНАЯ_ПЕЧАТЬ,1527,1,2,0,2,2,2,17,True,True,False
+hc_if_anal,АНАЛИТИКА,2654,2,0,1,9,8,1,23,True,False,True
+hc_if_analinfo,АНАЛИТИКА_ИНФО,1116,1,0,0,6,6,4,14,True,False,False
+hc_if_arrangelist,ПОДОБРАТЬ_ЗНАЧЕНИЯ,2617,1,0,2,3,3,2,21,True,False,True
+hc_if_ask,ЗАПРОС,1189,1,0,0,2,1,0,15,True,False,False
+hc_if_askextevent,ЗАПРОС_ВНЕШНЕГО_СОБЫТИЯ,2648,1,0,1,4,4,2,19,True,False,True
+hc_if_autocall,АВТОЗАПУСК,731,1,0,1,1,1,0,7,True,False,True
+hc_if_backup,РЕЗЕРВНОЕ_КОПИРОВАНИЕ,1079,1,0,0,2,1,0,10,True,False,False
+hc_if_beep,ЗВУК,268,1,0,0,0,0,0,7,True,False,False
+hc_if_binand,БИН_И,372,1,0,0,4,3,2,10,True,False,False
+hc_if_binnot,БИН_НЕ,293,1,0,0,3,3,3,10,True,False,False
+hc_if_binor,БИН_ИЛИ,378,1,0,0,4,3,2,10,True,False,False
+hc_if_binxor,БИН_ИСК,359,1,0,0,3,2,2,10,True,False,False
+hc_if_budjetver,БЮДЖЕТ,271,1,0,0,1,1,1,8,True,False,False
+hc_if_buildarc,АРХИВ_ЗАПИСАТЬ,1363,1,0,1,3,3,1,16,True,False,True
+hc_if_call,ВЫЗОВ,1468,1,1,1,1,1,0,26,True,True,True
+hc_if_callnew,ВЫЗВАТЬ,4248,4,1,0,0,0,0,24,True,True,False
+hc_if_cellexistsv,ЯЧЕЙКАВ_СУЩ,1008,1,0,0,1,1,1,9,True,False,False
+hc_if_cena,ЦЕНА,986,1,0,0,3,1,0,14,True,False,False
+hc_if_changeaccount,ИЗМЕНИТЬ_СЧЕТ,1403,1,0,1,2,2,2,15,True,False,True
+hc_if_changed,ИЗМЕНЕНА,785,1,0,0,7,7,1,11,True,False,False
+hc_if_checkaccess,ЕСТЬ_ДОСТУП,1075,1,0,0,3,3,1,11,True,False,False
+hc_if_checkrole,ЕСТЬ_ВОЗМОЖНОСТЬ,448,1,0,0,2,2,1,10,True,False,False
+hc_if_cislo,ЧИСЛО,299,1,0,0,0,0,0,9,True,False,False
+hc_if_clearyellow,ОБНУЛИТЬ_ЖЕЛТЫЕ,377,1,0,0,3,3,2,9,True,False,False
+hc_if_cloudver,ОБЛАЧНАЯ_ВЕРСИЯ,296,1,0,0,1,1,1,8,True,False,False
+hc_if_cntword,ВСЕГО_СЛОВ,923,1,0,1,3,3,2,13,True,False,True
+hc_if_cod,КОД_СИМВ,288,1,0,0,1,1,1,10,True,False,False
+hc_if_colontitul,КОЛОНТИТУЛ,1438,1,0,0,14,13,0,17,True,False,False
+hc_if_commit,ПОДТВЕРДИТЬ,696,1,0,1,4,4,1,9,True,False,True
+hc_if_compareaccount,СРАВ_СЧЕТА,472,1,0,0,3,3,1,13,True,False,False
+hc_if_comparevalue,СРАВ_ЗНАЧ,481,1,0,0,3,3,1,13,True,False,False
+hc_if_computer,КОМПЬЮТЕР,336,1,0,0,1,1,1,8,True,False,False
+hc_if_countm,ВСЕГОМ,781,1,0,0,5,4,3,12,True,False,False
+hc_if_crc32,КОНТРОЛЬНАЯ_СУММА,579,1,0,0,1,1,0,10,True,False,False
+hc_if_crc32file,КОНТРОЛЬНАЯ_СУММА_ФАЙЛА,774,1,0,0,0,0,0,11,True,False,False
+hc_if_createdir,СОЗДАТЬ_ДИР,681,1,0,0,2,2,1,11,True,False,False
+hc_if_currentdir,ДИР_ТЕК,191,1,0,0,0,0,0,7,True,False,False
+hc_if_currenttime,ВРЕМЯ_ТЕК,288,1,0,0,1,1,1,7,True,False,False
+hc_if_data,ДАТА,480,1,0,0,2,2,0,9,True,False,False
+hc_if_datakon,ДАТА_КОН,846,1,0,0,3,3,2,8,True,False,False
+hc_if_datanach,ДАТА_НАЧ,841,1,0,0,3,3,2,8,True,False,False
+hc_if_datap,ДАТАП,315,1,0,0,0,0,0,9,True,False,False
+hc_if_datap0,ДАТАП0,387,1,0,0,0,0,0,9,True,False,False
+hc_if_datatek,"ДАТА_ТЕК, ДАТА_ТЕК_СИС",565,1,0,0,1,0,0,8,True,False,False
+hc_if_dbf_count,БД_ВСЕГО,602,1,0,0,2,2,2,8,True,False,False
+hc_if_dbf_current,БД_ТЕКУЩАЯ,502,1,0,0,2,2,2,8,True,False,False
+hc_if_dbf_load,БД_СЧИТАТЬ,965,1,0,0,2,2,2,10,True,False,False
+hc_if_dbfclose,БД_ЗАКРЫТЬ,736,1,0,0,2,2,2,8,True,False,False
+hc_if_dbfcreate,БД_СОЗДАТЬ,1110,1,0,0,2,2,2,10,True,False,False
+hc_if_dbfedit,БД_РЕДАКТОР,2342,2,0,0,4,4,2,24,True,False,False
+hc_if_dbffld,БД_ПОЛЕ,3188,2,0,0,10,10,3,28,True,False,False
+hc_if_dbfgoto,БД_ПЕРЕЙТИ,279,0,0,0,2,2,2,6,False,False,False
+hc_if_dbfopen,БД_ОТКРЫТЬ,941,1,0,0,2,2,2,10,True,False,False
+hc_if_dbfreplace,БД_ЗАМЕНИТЬ,980,1,0,0,4,4,2,7,True,False,False
+hc_if_dbfsave,БД_ЗАПИСАТЬ,783,1,0,0,2,2,2,8,True,False,False
+hc_if_dbfselect,БД_ВЫБОР,1166,1,0,0,3,3,2,14,True,False,False
+hc_if_dbfsort,БД_СОРТ,487,1,0,0,2,2,2,9,True,False,False
+hc_if_debug,ОТЛАДКА,875,1,0,1,4,3,2,11,True,False,True
+hc_if_debugrw,СЛЕДИТЬ,837,1,0,1,4,3,2,11,True,False,True
+hc_if_decode,ДЕКОДИРОВАТЬ,415,1,0,0,3,2,1,11,True,False,False
+hc_if_defineclear,ОПРЕДЕЛИТЬ_СБРОС,439,1,0,0,4,4,2,7,True,False,False
+hc_if_defineval,ОПРЕДЕЛИТЬ_ЗНАЧ,436,1,0,0,3,3,1,9,True,False,False
+hc_if_definitiondef,ОПРЕДЕЛЕНИЕ_ПО_УМОЛЧАНИЮ,514,1,0,0,2,2,2,9,True,False,False
+hc_if_definitionreset,ОПРЕДЕЛЕНИЕ_СБРОС,627,1,0,0,3,3,2,9,True,False,False
+hc_if_del,УДАЛ,604,1,0,1,1,1,1,13,True,False,True
+hc_if_delanal,УДАЛИТЬ_АНАЛИТИКУ,832,1,0,1,3,3,2,12,True,False,True
+hc_if_delay,ПАУЗА,308,1,0,0,1,1,1,9,True,False,False
+hc_if_delchars,УДАЛ_СИМВ,510,1,0,0,2,2,2,12,True,False,False
+hc_if_deletedir,УДАЛИТЬ_ДИР,596,1,0,0,2,2,1,10,True,False,False
+hc_if_deleteevents,УДАЛИТЬ_СОБЫТИЯ,492,1,0,0,3,3,1,10,True,False,False
+hc_if_deletetoast,УДАЛИТЬ_УВЕДОМЛЕНИЕ,487,1,0,0,3,3,2,10,True,False,False
+hc_if_delgrapha,УДАЛИТЬ_ГРАФУ,330,1,0,0,2,2,0,8,True,False,False
+hc_if_delline,УДАЛИТЬ_СТРОКУ,632,1,0,0,1,1,0,10,True,False,False
+hc_if_delmenu,УБРАТЬ_МЕНЮ,3153,1,1,2,5,5,2,22,True,True,True
+hc_if_delnumber,УДАЛИТЬ_НОМЕР,1820,2,0,0,7,4,2,14,True,False,False
+hc_if_demover,ДЕМО_ВЕРСИЯ,288,1,0,0,1,1,1,8,True,False,False
+hc_if_den,ДЕНЬ,315,1,0,0,0,0,0,9,True,False,False
+hc_if_denp,ДЕНЬП,357,1,0,0,0,0,0,9,True,False,False
+hc_if_differencem,РАЗНИЦАМ,934,3,0,0,2,2,2,15,True,False,False
+hc_if_dirdbf,ДИР_ДОКУМЕНТОВ,317,1,0,0,0,0,0,7,True,False,False
+hc_if_div,ДЕЛ,493,1,0,0,0,0,0,10,True,False,False
+hc_if_drob,ДРОБ,221,1,0,0,0,0,0,9,True,False,False
+hc_if_edin,ЕДИН,427,1,0,0,2,1,0,11,True,False,False
+hc_if_edin_dop,ЕДИН_ДОП,438,1,0,0,3,1,0,11,True,False,False
+hc_if_emailrecipment,ДАННЫЕ_ДЛЯ_ПИСЬМА,895,1,0,0,3,2,1,12,True,False,False
+hc_if_embedreport,ВСТАВИТЬ_ОТЧЕТ,1743,3,0,0,1,1,1,13,True,False,False
+hc_if_enable,ДОСТУП,2680,1,0,0,14,14,4,32,True,False,False
+hc_if_encode,КОДИРОВАТЬ,311,1,0,0,3,2,1,11,True,False,False
+hc_if_endgroup,КОНЕЦ_ГР,1563,1,1,0,10,10,2,12,True,True,False
+hc_if_endpage,КОНЕЦ_СТРАНИЦЫ,936,1,0,0,6,6,3,10,True,False,False
+hc_if_endpageq,ВОЗМОЖЕН_РАЗРЫВ,883,1,0,0,4,4,3,9,True,False,False
+hc_if_endprint,КОНЕЦ_ПЕЧАТИ,523,1,0,0,4,4,3,9,True,False,False
+hc_if_endprogram,ЗАВЕРШЕНИЕ_РАБОТЫ,231,1,0,0,0,0,0,7,True,False,False
+hc_if_error,ОШИБКА,540,2,0,0,3,3,1,10,True,False,False
+hc_if_existanalitic,ЕСТЬ_АНАЛИТИКА,1732,1,0,0,7,7,3,12,True,False,False
+hc_if_existfile,СУЩ_ФАЙЛ,1137,1,0,1,1,1,0,14,True,False,True
+hc_if_exists,СУЩ,713,1,0,1,5,3,2,9,True,False,True
+hc_if_existscell,ЯЧЕЙКА_СУЩ,1012,1,0,0,1,1,1,9,True,False,False
+hc_if_existsub,ЕСТЬ_СУБСЧ,449,1,0,0,3,3,2,10,True,False,False
+hc_if_existtoast,ЕСТЬ_УВЕДОМЛЕНИЕ,635,1,0,0,3,3,3,10,True,False,False
+hc_if_exp,ЭКСП,237,1,0,0,0,0,0,9,True,False,False
+hc_if_exportoper,ЭКСПОРТ_ОПЕР,423,1,0,0,1,1,1,10,True,False,False
+hc_if_expression,ВЫРАЖЕНИЕ,2459,2,0,0,8,8,2,21,True,False,False
+hc_if_extcols,ДОП_КОЛОНКИ,1044,1,0,0,2,2,1,13,True,False,False
+hc_if_extcolsdop,ДОП_КОЛОНКИ_ИСКЛЮЧЕНИЯ,1044,1,0,0,5,5,1,12,True,False,False
+hc_if_extract,РАЗВЕРНУТЬ,1174,1,0,0,3,2,1,9,True,False,False
+hc_if_extractarc,АРХИВ_СЧИТАТЬ,1289,1,2,0,4,3,1,17,True,True,False
+hc_if_extracted,РАСКРЫВАЕМО,2056,1,0,1,6,6,1,12,True,False,True
+hc_if_extractedv,РАСКРЫВАЕМОВ,1833,1,0,1,5,5,1,11,True,False,True
+hc_if_extractv,РАЗВЕРНУТЬВ,1101,1,0,0,3,2,1,9,True,False,False
+hc_if_filecopy,ФАЙЛ_КОПИРОВАТЬ,2297,1,0,1,8,8,3,19,True,False,True
+hc_if_filedel,ФАЙЛ_УДАЛИТЬ,598,1,0,0,4,4,3,9,True,False,False
+hc_if_fileren,ФАЙЛ_ПЕРЕИМЕНОВАТЬ,1029,1,0,0,5,5,3,12,True,False,False
+hc_if_filterexists,ЕСТЬ_ФИЛЬТР,614,1,0,0,3,1,0,9,True,False,False
+hc_if_firmexists,ЕСТЬ_ФИРМЫ,413,1,0,0,3,3,3,8,True,False,False
+hc_if_firmlist,ВСЕ_ФИРМЫ,314,1,0,0,4,3,3,7,True,False,False
+hc_if_focus,ФОКУС,1881,1,0,0,9,9,1,24,True,False,False
+hc_if_format,ФОРМАТ,938,1,0,0,3,3,2,14,True,False,False
+hc_if_freever,БЕСПЛАТНАЯ_ВЕРСИЯ,306,1,0,0,1,1,1,8,True,False,False
+hc_if_fromjrn,ИЗ_ЖУРНАЛА,3052,1,0,1,12,12,3,21,True,False,True
+hc_if_getregistry,РЕЕСТР_КЛЮЧИ,1130,1,0,0,2,2,1,12,True,False,False
+hc_if_god,ГОД,448,1,0,0,1,1,0,9,True,False,False
+hc_if_group,ГРУППА,2841,1,0,1,11,10,2,15,True,False,True
+hc_if_group_recalc,ГРУППА_ПЕРЕСЧЕТ,894,1,0,1,6,6,2,11,True,False,True
+hc_if_groupv,ГРУППАВ,2894,1,0,1,10,10,2,16,True,False,True
+hc_if_groupv_recalc,ГРУППАВ_ПЕРЕСЧЕТ,897,1,0,1,6,6,2,11,True,False,True
+hc_if_guid,ГУИД (GUID),312,1,0,0,0,0,0,8,True,False,False
+hc_if_haveinternet,ЕСТЬ_ИНТЕРНЕТ,864,1,0,0,1,1,1,16,True,False,False
+hc_if_haveoper,ЕСТЬ_ОПЕР,445,1,0,0,1,1,1,8,True,False,False
+hc_if_haveunder,ЕСТЬ_ПОДУРОВНИ,721,1,0,0,6,6,2,10,True,False,False
+hc_if_help,СПРАВКА,303,1,0,0,0,0,0,9,True,False,False
+hc_if_hidecell,СКРЫТЬ_ЯЧЕЙКИ,929,1,0,0,2,2,1,10,True,False,False
+hc_if_hideemptyvalue,СКРЫТЬ_НУЛЕВЫЕ_ЗНАЧЕНИЯ,289,1,0,0,2,2,1,7,True,False,False
+hc_if_holiday,ПРАЗДНИК,1012,2,0,0,1,1,0,15,True,False,False
+hc_if_hour,ЧАС,392,1,0,0,1,1,0,9,True,False,False
+hc_if_importoper,ИМПОРТ_ОПЕР,1155,1,0,1,2,2,1,13,True,False,True
+hc_if_info,ИНФОРМАЦИЯ,490,1,0,0,3,3,1,11,True,False,False
+hc_if_input_value,ВВЕСТИ_ЗНАЧЕНИЕ,5448,4,0,6,6,4,2,57,True,False,True
+hc_if_insertbarcode,ВСТАВИТЬ_ШТРИХКОД,950,1,0,0,4,4,2,17,True,False,False
+hc_if_insertbitmap,ВСТАВИТЬ_РИСУНОК,1181,1,0,0,4,4,0,16,True,False,False
+hc_if_insertheaderandfooter,ВСТАВИТЬ_ШАПКУ_ПОДВАЛ,636,1,0,0,2,2,1,13,True,False,False
+hc_if_insertqrcode,ВСТАВИТЬ_ДВУМ_ШТРИХКОД,640,1,0,0,2,2,1,14,True,False,False
+hc_if_insertrama,ВСТАВИТЬ_РАМКУ,1140,1,0,0,2,2,1,14,True,False,False
+hc_if_insline,ВСТАВИТЬ_СТРОКУ,632,1,0,0,1,1,0,10,True,False,False
+hc_if_interface,ИНТЕРФЕЙС_ПОЛЬЗОВАТЕЛЯ,305,1,0,0,2,1,1,8,True,False,False
+hc_if_internet,ИНТЕРНЕТ_ЗАПРОС,1925,1,0,0,4,4,3,17,True,False,False
+hc_if_internetproxy,ИНТЕРНЕТ_ПРОКСИ,812,1,0,0,2,2,1,13,True,False,False
+hc_if_internetread,ИНТЕРНЕТ_СЧИТАТЬ,1782,1,0,1,6,6,3,18,True,False,True
+hc_if_internettimeout,ИНТЕРНЕТ_ТАЙМАУТ,605,1,0,0,3,3,1,11,True,False,False
+hc_if_intersection,ПЕРЕСЕЧЕНИЕ,1428,1,0,0,1,1,1,13,True,False,False
+hc_if_intersectionm,ПЕРЕСЕЧЕНИЕМ,1114,3,0,0,2,2,2,16,True,False,False
+hc_if_isaccountaccess,СЧЕТ_ДОСТУПЕН,719,1,0,1,4,2,0,10,True,False,True
+hc_if_isaccountused,СЧЕТ_ИСПОЛЬЗУЕТСЯ,353,1,0,0,0,0,0,9,True,False,False
+hc_if_ishost,ИСХ_ОСТ,379,1,0,0,5,5,4,9,True,False,False
+hc_if_ishostd,ИСХ_ОСТ_ДОП,415,1,0,0,7,5,4,9,True,False,False
+hc_if_ishostk,ИСХ_ОСТ_К,382,1,0,0,6,5,4,9,True,False,False
+hc_if_ishostnu,ИСХ_ОСТ_НУ,454,1,0,0,5,5,4,9,True,False,False
+hc_if_itogo,ИТОГО,4611,4,0,3,5,5,1,26,True,False,True
+hc_if_itogov,ИТОГОВ,4627,4,0,3,5,5,1,26,True,False,True
+hc_if_journalselect,ВЫБОР_ЗАПИСИ,9907,4,0,0,32,23,3,57,True,False,False
+hc_if_journalselects,ВЫБОР_ЗАПИСЕЙ,5570,2,0,0,21,15,1,38,True,False,False
+hc_if_jsonread,JSON_СЧИТАТЬ,497,1,0,0,0,0,0,10,True,False,False
+hc_if_justfilename,ИМЯ_ФАЙЛА,299,1,0,0,1,1,1,10,True,False,False
+hc_if_justpathname,ДИР_ФАЙЛА,289,1,0,0,1,1,0,10,True,False,False
+hc_if_kop,КОП,217,1,0,0,0,0,0,9,True,False,False
+hc_if_kopp,КОПП,365,1,0,0,0,0,0,9,True,False,False
+hc_if_kvartal,КВАРТАЛ,319,1,0,0,0,0,0,9,True,False,False
+hc_if_length,ДЛИНА,233,1,0,0,1,1,0,9,True,False,False
+hc_if_levedist,ПОХОЖЕСТЬ,368,1,0,0,0,0,0,9,True,False,False
+hc_if_level,УРОВЕНЬ,347,1,0,0,0,0,0,9,True,False,False
+hc_if_loadanal,АНАЛИТИКА_СЧИТАТЬ,2048,1,0,1,9,9,4,14,True,False,True
+hc_if_loaddoc,ДОКУМЕНТ_СЧИТАТЬ,1039,1,0,0,4,4,2,17,True,False,False
+hc_if_log,ЛОГ,284,1,0,0,0,0,0,9,True,False,False
+hc_if_many,МНОГО,636,1,0,1,5,3,2,9,True,False,True
+hc_if_maskaccanal,МАСКА_СЧЕТОВ_АНАЛИТИКИ,618,1,0,1,3,3,1,11,True,False,True
+hc_if_masksubaccount,МАСКА_СУБСЧЕТОВ,1872,1,0,0,5,1,0,12,True,False,False
+hc_if_max,МАКС,927,1,0,0,1,1,0,11,True,False,False
+hc_if_mergem,ОБЪЕДИНЕНИЕМ,938,2,0,0,2,2,2,14,True,False,False
+hc_if_mes,МЕС,314,1,0,0,0,0,0,9,True,False,False
+hc_if_mesp,МЕСП,325,1,0,0,0,0,0,9,True,False,False
+hc_if_message,СООБЩЕНИЕ,721,1,0,0,3,2,0,10,True,False,False
+hc_if_min,МИН,907,1,0,0,1,1,0,11,True,False,False
+hc_if_minmaxm,"МИНМ, МАКСМ",1078,1,0,0,6,5,3,21,True,False,False
+hc_if_minutes,МИНУТЫ,403,1,0,0,1,1,0,9,True,False,False
+hc_if_mod,ОСТ,244,1,0,0,0,0,0,10,True,False,False
+hc_if_moveprovs,ПЕРЕНОС_ПРОВОДОК,2647,1,0,0,9,3,0,20,True,False,False
+hc_if_nazv,НАЗВ,366,1,0,0,3,2,1,11,True,False,False
+hc_if_nazvfull,НАЗВ_ПОЛН,1100,1,0,0,3,3,1,12,True,False,False
+hc_if_notnull,НЕ_ПУСТО,1039,0,0,0,3,3,0,11,False,False,False
+hc_if_num,КОД_СЧЕТА,879,1,0,1,5,5,2,11,True,False,True
+hc_if_number,НОМЕР,1502,1,0,0,5,3,2,18,True,False,False
+hc_if_numonly,КОД_СЧЕТА_ТОЛЬКО,538,1,0,0,6,6,3,10,True,False,False
+hc_if_obd,ОБД,3001,1,0,1,7,4,0,18,True,False,True
+hc_if_obd_d,ОБД_ДОП,1259,1,0,1,8,4,0,18,True,False,True
+hc_if_obd_k,ОБД_К,1251,1,0,1,7,4,0,18,True,False,True
+hc_if_obd_nu,ОБД_НУ,361,0,0,1,2,1,0,2,False,False,True
+hc_if_obk,ОБК,3079,1,0,1,7,4,0,19,True,False,True
+hc_if_obk_d,ОБК_ДОП,1246,1,0,1,8,4,0,17,True,False,True
+hc_if_obk_k,ОБК_К,1239,1,0,1,7,4,0,17,True,False,True
+hc_if_obknu,ОБК_НУ,373,0,0,1,2,1,0,3,False,False,True
+hc_if_obnu,ОБНУ,1064,1,0,1,4,2,0,11,True,False,True
+hc_if_obnu_d,ОБНУ_ДОП,1144,1,0,1,5,2,0,11,True,False,True
+hc_if_obnu_k,ОБНУ_К,1131,1,0,1,4,2,0,11,True,False,True
+hc_if_oborot,ОБОРОТЫ,723,1,0,1,4,3,0,10,True,False,True
+hc_if_oborotcond,Функция ОБОРОТЫ_УСЛОВИЕ,1618,1,0,1,8,8,2,13,True,False,True
+hc_if_okrugl,ОКРУГЛЕНИЕ,3283,4,0,0,1,1,0,40,True,False,False
+hc_if_ondialog,ВКЛ_ДИАЛОГИ,689,1,0,0,3,3,0,9,True,False,False
+hc_if_onhid,ВКЛ_СОБЫТИЯ_КЛАВИАТУРЫ,1724,1,0,0,3,2,0,15,True,False,False
+hc_if_opredel,ОПРЕДЕЛИТЬ,1010,2,0,0,5,5,1,11,True,False,False
+hc_if_osd,ОСД,1573,1,0,1,3,1,0,15,True,False,True
+hc_if_osd_d,ОСД_ДОП,982,1,0,1,4,1,0,15,True,False,True
+hc_if_osd_k,ОСД_К,973,1,0,1,3,1,0,15,True,False,True
+hc_if_osdn,ОСДН,740,1,0,1,3,1,0,12,True,False,True
+hc_if_osdn_d,ОСДН_ДОП,660,1,0,1,4,1,0,12,True,False,True
+hc_if_osdn_k,ОСДН_К,653,1,0,1,3,1,0,12,True,False,True
+hc_if_osdnu,ОСД_НУ,373,0,0,1,2,1,0,3,False,False,True
+hc_if_osk,ОСК,1509,1,0,1,3,1,0,15,True,False,True
+hc_if_osk_d,ОСК_ДОП,986,1,0,1,4,1,0,15,True,False,True
+hc_if_osk_k,ОСК_К,977,1,0,1,3,1,0,15,True,False,True
+hc_if_oskn,ОСКН,747,1,0,1,3,1,0,12,True,False,True
+hc_if_oskn_d,ОСКН_ДОП,664,1,0,1,4,1,0,12,True,False,True
+hc_if_oskn_k,ОСКН_К,657,1,0,1,3,1,0,12,True,False,True
+hc_if_osknnu,ОСКН_НУ,373,0,0,1,2,1,0,3,False,False,True
+hc_if_ostnu,ОСК_НУ,374,0,0,1,2,1,0,3,False,False,True
+hc_if_otcgod,ОТЧ_ГОД,388,1,0,0,4,4,2,9,True,False,False
+hc_if_otcmes,ОТЧ_МЕС,481,1,0,0,4,4,2,9,True,False,False
+hc_if_output,ВЫВЕСТИ,4413,1,2,0,35,11,1,49,True,True,False
+hc_if_packoper,УПАК_ОПЕР,821,1,0,0,3,3,2,9,True,False,False
+hc_if_paramstr,ПАРАМЕТР_ЗАПУСКА,620,1,0,0,1,1,0,10,True,False,False
+hc_if_pathmenu,ПУТЬ_МЕНЮ,1088,1,0,0,3,3,2,15,True,False,False
+hc_if_period,ПЕРИОД,1032,1,0,0,4,4,2,15,True,False,False
+hc_if_periodkon,ПЕРИОД_КОН,411,1,0,0,4,4,1,8,True,False,False
+hc_if_periodnach,ПЕРИОД_НАЧ,409,1,0,0,4,4,1,8,True,False,False
+hc_if_podsch,ПОДСЧ,690,1,0,0,1,1,1,12,True,False,False
+hc_if_podstr,ПОДСТР,1031,1,0,0,1,1,1,14,True,False,False
+hc_if_pos,ПОЗ,1098,1,0,0,2,2,2,12,True,False,False
+hc_if_posrev,ПОЗ_ОБР,1412,1,0,0,2,2,2,12,True,False,False
+hc_if_printconfig,ПАРАМЕТРЫ_ПЕЧАТИ,1152,1,4,0,6,2,2,15,True,True,False
+hc_if_prop,СТРОЧ,253,1,0,0,1,1,1,10,True,False,False
+hc_if_provnu,ПРОВОДКА_НУ,1495,1,0,0,3,1,0,13,True,False,False
+hc_if_provod,ПРОВОДКА,3484,1,0,1,14,10,3,26,True,False,True
+hc_if_provodkagr,ПРОВОДКАГР,2154,2,0,1,13,9,1,23,True,False,True
+hc_if_quest,? (вопросительный знак),558,1,0,0,0,0,0,10,True,False,False
+hc_if_random,СЛУЧ_ЧИСЛО,349,1,0,0,0,0,0,10,True,False,False
+hc_if_rashkosv,СТАТЬЯ_КОСВ,392,1,0,0,3,1,0,10,True,False,False
+hc_if_razbor,РАЗБОР,1553,2,0,0,1,1,1,17,True,False,False
+hc_if_refresh,ОБНОВИТЬ_СПИСОК,1746,1,0,0,6,6,1,21,True,False,False
+hc_if_refreshmenu,ОБНОВИТЬ_МЕНЮ,272,1,0,0,1,1,0,7,True,False,False
+hc_if_refreshrep,ОБНОВИТЬ_ОТЧЕТ,379,1,0,0,1,1,0,7,True,False,False
+hc_if_reset,ОБНУЛИТЬ,1837,2,0,2,4,3,1,16,True,False,True
+hc_if_rim,РИМ,270,1,0,0,0,0,0,9,True,False,False
+hc_if_rollback,ОТМЕНИТЬ,410,1,0,0,2,2,1,8,True,False,False
+hc_if_roundcell,ВЫРОВНЯТЬ,805,1,0,1,3,3,1,10,True,False,True
+hc_if_roundcellv,ВЫРОВНЯТЬВ,897,1,0,1,4,4,1,10,True,False,True
+hc_if_rub,РУБ,219,1,0,0,0,0,0,9,True,False,False
+hc_if_rubp,РУБП,365,1,0,0,0,0,0,9,True,False,False
+hc_if_savedoc,ДОКУМЕНТ_ЗАПИСАТЬ,2044,1,0,2,7,7,3,16,True,False,True
+hc_if_savevar,ХРАНИТЬ,1351,2,0,0,1,1,1,14,True,False,False
+hc_if_scet_ak,СЧЕТ_АКТ,473,1,0,0,1,1,0,9,True,False,False
+hc_if_scet_dop,СЧЕТ_ДОП,783,1,0,0,4,1,0,11,True,False,False
+hc_if_scet_exist,СЧЕТ_СУЩ,377,1,0,0,1,1,0,9,True,False,False
+hc_if_scet_kol,СЧЕТ_КОЛ,352,1,0,0,2,1,0,9,True,False,False
+hc_if_scet_pas,СЧЕТ_ПАС,492,1,0,0,1,1,0,9,True,False,False
+hc_if_scet_sver,СЧЕТ_СВЕР,497,1,0,0,2,1,0,9,True,False,False
+hc_if_sceta,СЧЕТА,720,1,0,1,6,3,0,11,True,False,True
+hc_if_searchm,НАЙТИМ,967,1,0,0,5,4,3,12,True,False,False
+hc_if_seconds,СЕКУНДЫ,415,1,0,0,1,1,0,9,True,False,False
+hc_if_sectioncurrent,ТЕК,2411,1,2,6,12,12,1,22,True,True,True
+hc_if_select,ВЫБОР,8445,3,1,4,8,7,2,57,True,True,True
+hc_if_select_values,ВЫБРАТЬ_ЗНАЧЕНИЕ,2415,1,0,3,5,5,3,21,True,False,True
+hc_if_selectanal,ВЫБОР_АНАЛИТИКИ,759,1,0,0,5,4,2,12,True,False,False
+hc_if_selectdir,ВЫБОР_ДИР,645,1,0,0,1,1,1,11,True,False,False
+hc_if_selectfile,ВЫБОР_ФАЙЛА,2329,1,0,0,1,1,1,18,True,False,False
+hc_if_selectfromreport,ВЫБОР_ИЗ_ОТЧЕТА,1306,1,0,0,2,2,1,12,True,False,False
+hc_if_selectfunction,ФУНКЦИЯ_ВЫБРАТЬ!,1420,1,1,0,6,5,1,14,True,True,False
+hc_if_selectgroup,ВЫБОР_ГРУППЫ,1165,1,0,0,3,3,1,12,True,False,False
+hc_if_selectgroups,ВЫБОР_ГРУПП,2011,1,0,0,3,3,1,14,True,False,False
+hc_if_selectscet,ВЫБОР_СЧЕТА,4415,1,0,1,9,6,0,31,True,False,True
+hc_if_selecttopic,ВЫБОР_СТАТЬИ,868,1,0,1,3,1,0,12,True,False,True
+hc_if_sendevent,ПОСЛАТЬ_СОБЫТИЕ,982,1,2,0,7,7,3,13,True,True,False
+hc_if_sendmail,ОТПРАВИТЬ_ПИСЬМО,982,1,0,0,3,2,2,13,True,False,False
+hc_if_sendmaildirect,ОТПРАВИТЬ_ПИСЬМО_НАПРЯМУЮ,1838,1,0,0,1,1,1,20,True,False,False
+hc_if_sendtoast,ПОСЛАТЬ_УВЕДОМЛЕНИЕ,3954,4,2,0,4,4,3,25,True,True,False
+hc_if_sequenceanal,ПОРЯДОК_АНАЛИТИК,658,1,0,0,3,2,0,10,True,False,False
+hc_if_serverconnect,СЕРВЕР_ПОДКЛЮЧИТЬ,1818,1,0,1,6,5,2,21,True,False,True
+hc_if_serverconnected,СЕРВЕР_ПОДКЛЮЧЕН,421,1,0,0,3,3,2,8,True,False,False
+hc_if_serversend,СЕРВЕР_ОТПРАВИТЬ,1444,3,0,0,3,2,1,16,True,False,False
+hc_if_set,МНОЖЕСТВО,812,1,0,1,1,1,0,11,True,False,True
+hc_if_setupdialog,ДИАЛОГ_НАСТРОЙКИ,1325,1,0,0,6,6,2,12,True,False,False
+hc_if_setuplist,НАСТРОИТЬ_ПОРЯДОК,1647,1,0,2,3,3,2,17,True,False,True
+hc_if_signdecoding,ПОДПИСЬ_РАСШИФРОВАТЬ,1943,1,6,0,10,7,5,18,True,True,False
+hc_if_signencoding,ПОДПИСЬ_ШИФРОВАТЬ,2273,1,6,0,10,7,5,19,True,True,False
+hc_if_signinfo,СЕРТИФИКАТ_ИНФО,1164,1,8,0,9,9,6,18,True,True,False
+hc_if_signselect,ВЫБОР_СЕРТИФИКАТА,712,1,0,0,8,8,6,9,True,False,False
+hc_if_signstring,ПОДПИСЬ_ДОБАВИТЬ,2337,1,6,0,10,8,6,19,True,True,False
+hc_if_signverify,СЕРТИФИКАТ_ПРОВЕРИТЬ,1302,1,8,0,8,8,6,18,True,True,False
+hc_if_simv,СИМВ,226,1,0,0,1,1,1,10,True,False,False
+hc_if_singular,ЕДИНСТВЕННО,710,1,0,1,5,3,2,9,True,False,True
+hc_if_sortreportv,СОРТИРОВАТЬВ,3689,1,0,4,5,4,0,33,True,False,True
+hc_if_stack,СТЕК,260,1,0,0,2,2,2,8,True,False,False
+hc_if_start,ВЫПОЛНИТЬ,1182,1,0,0,0,0,0,12,True,False,False
+hc_if_start_html,СТАРТ_БРАУЗЕР,1296,1,1,0,2,2,1,17,True,True,False
+hc_if_start_menu,СТАРТ_МЕНЮ,560,1,0,0,3,1,1,10,True,False,False
+hc_if_startfrm,СТАРТ_БЛАНК,3178,1,0,1,10,8,2,24,True,False,True
+hc_if_startjournal,СТАРТ_ЖУРНАЛ,5473,3,0,0,15,12,2,36,True,False,False
+hc_if_startoper,СТАРТ_ОПЕРАЦИЯ,1165,1,0,0,7,7,2,14,True,False,False
+hc_if_startprint,НАЧАЛО_ПЕЧАТИ,437,1,0,0,5,4,3,9,True,False,False
+hc_if_startrep,СТАРТ_ОТЧЕТ,1449,1,0,1,4,4,1,14,True,False,True
+hc_if_startterminal,СТАРТ_ТЕРМИНАЛ,12599,3,2,2,43,22,5,78,True,True,True
+hc_if_startterminaldop,СТАРТ_ТЕРМИНАЛ_ДОП,4154,2,0,0,5,5,1,39,True,False,False
+hc_if_status,СТАТУС,750,1,0,1,1,1,1,9,True,False,True
+hc_if_statusglobal,СТАТУС_ГЛОБАЛ,799,1,0,0,1,1,1,12,True,False,False
+hc_if_stopterminal,СТОП_ТЕРМИНАЛ,176,1,0,0,2,1,1,7,True,False,False
+hc_if_stornokorr,СТОРНО_КОРР,665,1,0,0,1,1,0,11,True,False,False
+hc_if_str,СТР,1227,1,0,1,3,3,2,15,True,False,True
+hc_if_str0,СТР0,880,1,0,1,2,2,2,13,True,False,True
+hc_if_strf,СТРФ,1057,1,0,1,5,4,2,15,True,False,True
+hc_if_strofchar,СТРОКА_СИМВ,527,1,0,0,1,1,1,12,True,False,False
+hc_if_subs,СУБСЧЕТ,1609,1,0,0,4,1,0,13,True,False,False
+hc_if_sumcell,СУММА_ЯЧЕЕК,1009,1,0,0,3,3,0,11,True,False,False
+hc_if_summ,СУММАМ,1552,1,0,0,7,6,3,20,True,False,False
+hc_if_summap,СУММАП,550,1,0,1,1,1,0,10,True,False,True
+hc_if_summap_a,СУММАП_АНГЛ,692,1,0,1,1,1,0,10,True,False,True
+hc_if_summaprop,СУММАПРОП,589,1,0,0,1,1,0,11,True,False,False
+hc_if_tempdir,ДИР_ВРЕМЕННАЯ,226,1,0,0,0,0,0,7,True,False,False
+hc_if_terminalexists,ЕСТЬ_ТЕРМИНАЛ,453,1,0,0,4,4,3,8,True,False,False
+hc_if_terminalrefresh,ОБНОВИТЬ_ТЕРМИНАЛ,457,1,0,0,4,4,3,8,True,False,False
+hc_if_time,ВРЕМЯ,398,1,0,0,2,2,0,9,True,False,False
+hc_if_timeron,ВКЛ_ТАЙМЕР_ДИАЛОГ,840,1,0,0,6,6,2,11,True,False,False
+hc_if_topic,СТАТЬЯ,337,1,0,0,1,1,0,10,True,False,False
+hc_if_topicexists,СТАТЬЯ_СУЩ,367,1,0,0,1,1,0,10,True,False,False
+hc_if_topickorr,СТАТЬЯ_КОРР,557,1,0,0,3,2,0,10,True,False,False
+hc_if_topicvalid,СТАТЬЯ_ВЕРНА,743,1,0,0,1,1,0,12,True,False,False
+hc_if_topplus,СТАТЬЯ_ДОХ,366,1,0,0,2,1,0,10,True,False,False
+hc_if_toprash,СТАТЬЯ_РАСХ,371,1,0,0,2,1,0,10,True,False,False
+hc_if_topsub,ЕСТЬ_СУБСТАТЬИ,421,1,0,0,1,1,0,10,True,False,False
+hc_if_transpose,ТРАНСПОНИРОВАТЬ,471,1,0,0,0,0,0,7,True,False,False
+hc_if_trim,"УБР_ПРОБ, УБР_ПРОБ_ЛЕВ, УБР_ПРОБ_ПРАВ",668,1,0,0,1,1,0,11,True,False,False
+hc_if_type,ТИП,452,2,0,0,2,2,2,12,True,False,False
+hc_if_udal_scet_z,УДАЛИТЬ_СЧЕТ,508,1,0,0,0,0,0,9,True,False,False
+hc_if_updateprogram,ОБНОВИТЬ_ПРОГРАММУ,673,1,0,0,2,1,0,10,True,False,False
+hc_if_uplevel,ВЕРХ_УРОВЕНЬ,538,1,0,0,3,3,1,10,True,False,False
+hc_if_upscet,ВЕРХСЧ,794,1,0,0,1,1,1,13,True,False,False
+hc_if_urldecode,УРЛ_ДЕКОДИРОВАТЬ,353,1,0,0,0,0,0,9,True,False,False
+hc_if_urlencode,УРЛ_КОДИРОВАТЬ,465,1,0,0,0,0,0,10,True,False,False
+hc_if_username,ПОЛЬЗОВАТЕЛЬ,475,1,0,0,1,1,1,8,True,False,False
+hc_if_userscount,РАБОТАЕТ_ПОЛЬЗОВАТЕЛЕЙ,306,1,0,0,0,0,0,7,True,False,False
+hc_if_ver,ВЕРСИЯ,884,1,0,0,4,3,3,14,True,False,False
+hc_if_verifystring,ПОДПИСЬ_ПРОВЕРИТЬ,1164,1,2,0,8,6,6,12,True,True,False
+hc_if_visible,ВИДИМОСТЬ,1952,1,0,0,13,13,4,28,True,False,False
+hc_if_visibletabs,ВИДИМОСТЬ_ЗАКЛАДКИ,445,1,0,0,5,5,1,10,True,False,False
+hc_if_vopros,ВОПРОС,2708,1,0,1,3,0,0,16,True,False,True
+hc_if_waschanged,БЫЛИ_ИЗМЕНЕНИЯ,609,1,0,1,1,1,0,8,True,False,True
+hc_if_wizard,ВИЗАРД,1861,1,0,0,14,14,4,17,True,False,False
+hc_if_word,СЛОВО,1132,1,0,1,3,3,2,16,True,False,True
+hc_if_words,СЛОВА,1249,2,0,1,4,4,3,17,True,False,True
+hc_if_workobject,РАБОЧИЕ_ОБЪЕКТЫ,3354,2,0,1,7,5,0,17,True,False,True
+hc_if_zagl,ЗАГЛ,243,1,0,0,1,1,1,10,True,False,False
+hc_if_zam,ЗАМ,977,1,0,0,1,1,1,14,True,False,False
+hc_if_zamrtf,ЗАМ_RTF,790,1,0,0,0,0,0,12,True,False,False
+hc_if_zapnumber,ЗАП_НОМЕР,2006,1,0,1,14,12,2,21,True,False,True
+hc_if_zapoper,ЗАП_ОПЕР,1923,2,0,1,4,4,2,17,True,False,True
+hc_if_zapopergroup,ЗАП_ОПЕР!,165,0,0,0,3,3,1,5,False,False,False
+hc_if_zapselectanal,ЗАП_ВЫБОР_АНАЛИТИКИ,666,1,0,0,3,3,1,10,True,False,False
+hc_if_znach,ЗНАЧ,1725,1,0,0,3,3,1,14,True,False,False
+hc_if_znachsys,ЗНАЧ_СИС,1026,1,0,1,1,1,1,13,True,False,True
+hc_if_znachtest,ЗНАЧ_ТЕСТ,1071,1,0,0,3,3,1,12,True,False,False
+hc_if_zncena,ЗНАК_ЦЕНА,488,1,0,0,4,3,3,9,True,False,False
+hc_if_znkol,ЗНАК_КОЛ,491,1,0,0,4,3,3,9,True,False,False
+hc_if_znsum,ЗНАК_СУМ,353,1,0,0,4,3,3,9,True,False,False
+hc_if_znval,ЗНАК_ВАЛ,502,1,0,0,4,3,3,9,True,False,False
+hc_ifchgtypobjthenfieldbyname,"Тип объектной переменной менялся. Обращение к полю будет по имени, а не по индексу (медленнее)",718,1,0,0,0,0,0,3,True,False,False
+hc_ifchgtypobjthennotcallmeth,Тип объектной переменной менялся. Вызов методов и функций не возможен,415,1,0,0,0,0,0,3,True,False,False
+hc_importjrnerr,Ошибка импорта журнала,232,0,0,0,2,2,0,1,False,False,False
+hc_incompatiable_types,Несовместимые типы: ... и ...,579,1,0,0,0,0,0,4,True,False,False
+hc_index,Первичный ключ,743,0,0,0,3,2,1,3,False,False,False
+hc_indexneed,"Ожидалось выражение индекса, начинающееся с ""!"" или ""[""",262,1,0,0,0,0,0,2,True,False,False
+hc_initerror,Ошибка инициализации ...,286,0,0,0,1,0,0,1,False,False,False
+hc_inputoutputformat,Форматы ввода и вывода,6238,0,10,43,34,30,0,42,False,True,True
+hc_insert,ВСТАВИТЬ,410,1,0,0,1,1,1,12,True,False,False
+hc_internalreports,Отчеты,6910,0,1,5,17,11,3,30,False,True,True
+hc_internetfunc,Функции для работы с Интернет,2773,0,1,3,15,14,3,30,False,True,True
+hc_invalid_index,Недопустимый тип индекса,73,0,0,0,0,0,0,1,False,False,False
+hc_invalid_param,Неверно заданы параметры функции,309,1,0,0,0,0,0,2,True,False,False
+hc_invalidinterface,Для работы с объектом доступен только интерфейс ...,105,0,0,0,0,0,0,1,False,False,False
+hc_invalidopertype,Ошибочная операция для типа ...,193,0,0,0,1,1,0,1,False,False,False
+hc_invalidstringconst,Ошибочная строковая константа,333,0,0,0,1,1,0,2,False,False,False
+hc_is_haveoborot,ЕСТЬ_ОБОРОТЫ,1301,1,0,1,5,3,1,16,True,False,True
+hc_iteration_change,Изменение переменной счетчика цикла (...),333,1,0,0,0,0,0,2,True,False,False
+hc_iterator_change,Возможное изменение переменной счетчика цикла (...),681,3,0,0,0,0,0,6,True,False,False
+hc_itidnotfield,... - не является полем журнала(ов) ...,187,1,0,0,0,0,0,2,True,False,False
+hc_ja_buhoborot,Объект ЖУРНАЛ(бухобороты),841,0,1,0,6,4,0,2,False,True,False
+hc_ja_buhoper,Объект ЖУРНАЛ(бухоперации),784,0,1,0,3,2,0,2,False,True,False
+hc_ja_buhprov,Объект ЖУРНАЛ(бухпроводки),1084,0,1,0,6,3,0,2,False,True,False
+hc_jaeditdlg,Изменение структуры,3313,0,0,1,16,10,2,19,False,False,True
+hc_jaerrormustseparate,Чтобы связывать проводки журнал ... должен быть исключен из списка общих журналов,238,0,0,0,3,3,0,1,False,False,False
+hc_jaferror,Ошибка компиляции обработчика,57,0,0,0,0,0,0,1,False,False,False
+hc_jafhandlenotfound,Не найден обработчик ... для функции ...,166,0,0,0,0,0,0,1,False,False,False
+hc_jafunc,Обработчики,6994,0,1,21,57,56,0,21,False,True,True
+hc_jafunc2,Параметры,20953,0,0,8,79,41,6,93,False,False,True
+hc_jafunc_add,Обработчик перед записью,1856,2,0,1,3,3,1,13,True,False,True
+hc_jafunc_afteradd,Обработчик после записи,993,1,0,1,3,3,1,7,True,False,True
+hc_jafunc_afterdelete,Обработчик после удаления,1128,1,0,1,1,1,0,6,True,False,True
+hc_jafunc_cancel,Обработчик перед отменой,1131,1,0,1,2,2,0,7,True,False,True
+hc_jafunc_changeall,Обработчик при изменении полей,1005,1,0,0,4,4,0,6,True,False,False
+hc_jafunc_check,Обработчик проверки поля,923,1,0,0,1,1,0,4,True,False,False
+hc_jafunc_chg,Обработчик при изменении поля,2368,3,0,1,5,5,1,14,True,False,True
+hc_jafunc_clear,Обработчик очистки базы данных,2850,1,0,0,4,2,0,18,True,False,False
+hc_jafunc_copy,Обработчик копирования в буфера обмена,1500,2,0,0,1,0,0,9,True,False,False
+hc_jafunc_del,Обработчик перед удалением,1659,2,0,1,1,1,0,13,True,False,True
+hc_jafunc_dlg,Обработчик перед диалогом,2389,2,0,1,2,2,0,10,True,False,True
+hc_jafunc_end,Обработчик при завершении,488,1,0,0,1,1,1,4,True,False,False
+hc_jafunc_export,"Обработчик меню ""Экспорт в""",1420,1,0,1,0,0,0,6,True,False,True
+hc_jafunc_external,Обработчик внешнего события,9381,9,0,2,40,28,0,44,True,False,True
+hc_jafunc_filteranal,Обработчик фильтр аналитик,1551,1,0,0,3,3,0,7,True,False,False
+hc_jafunc_goto,"Обработчик меню ""Перейти к""",1233,1,0,0,1,1,0,9,True,False,False
+hc_jafunc_group,Обработчик группового выбора,1391,1,0,0,5,4,1,9,True,False,False
+hc_jafunc_hint,Обработчик подсказка поля,755,1,0,0,1,1,1,5,True,False,False
+hc_jafunc_hintrec,Обработчик подсказка записи,1152,1,0,0,2,2,1,7,True,False,False
+hc_jafunc_import,"Обработчик меню ""Импорт из""",1438,1,0,1,0,0,0,6,True,False,True
+hc_jafunc_kind,Обработчик вид журнала,2509,2,0,0,8,8,0,11,True,False,False
+hc_jafunc_linkbutton,Обработчик по кнопке связи,1469,1,0,2,1,1,0,10,True,False,True
+hc_jafunc_linkbuttonoperation,Обработчик кнопки связи для операции,771,1,0,2,0,0,0,5,True,False,True
+hc_jafunc_menu,Обработчик вида контекстного меню,1618,1,0,2,5,4,1,13,True,False,True
+hc_jafunc_paste,Обработчик вставки из буфера обмена,692,1,0,0,2,2,0,5,True,False,False
+hc_jafunc_prov,Обработчик проводки,2291,1,0,0,8,7,2,11,True,False,False
+hc_jafunc_rightcaption,Обработчик правый заголовок,541,1,0,0,1,1,0,4,True,False,False
+hc_jafunc_sel,Обработчик при выборе значения,5641,3,0,4,16,16,0,25,True,False,True
+hc_jafunc_start,Обработчик при старте,1014,2,0,0,1,1,1,7,True,False,False
+hc_jafunc_startbutton,"Обработчик по кнопке ""Старт""",709,1,0,1,1,1,0,5,True,False,True
+hc_jafunc_status,Обработчик строка статуса,1472,2,0,0,4,4,0,11,True,False,False
+hc_jafunc_timer,Обработчик по таймеру,1769,1,0,2,4,4,0,7,True,False,True
+hc_jafunc_usercontents,Обработчик свое оглавление,1824,1,0,0,4,4,0,8,True,False,False
+hc_jafunc_userfilter,Обработчик свой фильтр,1458,1,0,0,0,0,0,6,True,False,False
+hc_jafunc_webserver,Обработчик веб-сервера,2080,1,0,3,1,1,0,16,True,False,True
+hc_jafuncmainmenu,Обработчик вид главного меню,805,1,0,0,4,3,1,5,True,False,False
+hc_jafuncrefresh,Обработчик внешнего изменения,732,1,0,1,5,5,0,5,True,False,True
+hc_jalinktosource,Подключение журнала,1184,0,0,0,3,3,1,7,False,False,False
+hc_jasetup,Настройка журналов,3783,0,0,3,21,12,0,23,False,False,True
+hc_joinalreadyexists,Запись журнала уже проведена в бухгалтерии,399,0,0,0,3,3,0,2,False,False,False
+hc_joincyclhint,Журналы в запросе имеют циклические ссылки,965,0,0,0,1,1,0,2,False,False,False
+hc_journalundefined,"Журнал ... должен был быть объявлен ранее, чтобы использоваться в условии",366,2,0,0,1,1,0,5,True,False,False
+hc_jrn_access,ДОСТУП,2028,1,0,1,2,2,1,18,True,False,True
+hc_jrn_accessno,"ДОСТУП_НЕТ, ДОСТУП_ДА",379,1,0,0,1,1,1,9,True,False,False
+hc_jrn_add,ДОБАВИТЬ,1827,0,0,1,7,6,2,13,False,False,True
+hc_jrn_addtocache,ДОБАВИТЬ_В_КЭШ,680,1,0,0,8,8,0,7,True,False,False
+hc_jrn_all,ВСЕГО,280,1,0,0,0,0,0,7,True,False,False
+hc_jrn_attachdet,ПРИКРЕПИТЬ_ДЕТАЛЬ,1253,1,0,1,5,3,1,13,True,False,True
+hc_jrn_blockeddet,БЛОКИРОВКА_ДЕТ,1266,1,0,0,4,2,0,11,True,False,False
+hc_jrn_changed,ИЗМЕНЕН,899,1,0,0,6,6,1,11,True,False,False
+hc_jrn_checkmenu,ДОСТУПНО_МЕНЮ,819,1,0,1,4,4,2,11,True,False,True
+hc_jrn_clear,ОЧИСТИТЬ,1132,1,0,1,3,3,0,10,True,False,True
+hc_jrn_closeeditor,ЗАКРЫТЬ,753,1,1,1,1,1,1,11,True,True,True
+hc_jrn_countdetail,КОЛ_ДЕТАЛЕЙ,1037,1,0,1,3,2,2,11,True,False,True
+hc_jrn_current,ТЕКУЩАЯ,238,1,0,1,1,1,0,5,True,False,True
+hc_jrn_currentscheme,ТЕКУЩИЙ_ВИД,317,1,0,0,0,0,0,7,True,False,False
+hc_jrn_deldetail,УДАЛ_ДЕТАЛЬ,1941,1,0,2,5,4,0,13,True,False,True
+hc_jrn_delete,УДАЛИТЬ,765,1,0,2,1,1,0,10,True,False,True
+hc_jrn_detachdetail,ОТКРЕПИТЬ_ДЕТАЛЬ,1128,1,0,0,4,3,1,11,True,False,False
+hc_jrn_detail,ДЕТАЛИЗАЦИЯ,2078,1,0,2,9,7,3,14,True,False,True
+hc_jrn_edit,РЕДАКТИРОВАТЬ,1689,1,0,1,5,2,0,14,True,False,True
+hc_jrn_editdetail,ВЫБОР_ДЕТАЛИ,2567,2,0,2,10,7,1,19,True,False,True
+hc_jrn_eof,КОНЕЦ_ФАЙЛА,58,0,0,1,0,0,0,1,False,False,True
+hc_jrn_export,ЭКСПОРТ,2784,1,1,1,6,5,2,17,True,True,True
+hc_jrn_exportrec,ЭКСПОРТ_ЗАПИСИ,948,2,0,0,4,4,1,17,True,False,False
+hc_jrn_field,ПОЛЕ,758,1,0,0,5,5,3,11,True,False,False
+hc_jrn_filter,ФИЛЬТР,275,1,0,0,1,1,0,8,True,False,False
+hc_jrn_first,ПЕРВАЯ,58,0,0,1,0,0,0,1,False,False,True
+hc_jrn_fldlength,ДЛИНА_ПОЛЯ,478,1,0,0,1,1,1,9,True,False,False
+hc_jrn_fldtype,ТИП_ПОЛЯ,652,1,0,0,2,2,1,10,True,False,False
+hc_jrn_goto,ПЕРЕЙТИ,58,0,0,1,0,0,0,1,False,False,True
+hc_jrn_groupfunc,"ДОБАВИТЬ_ГР, ЗАПИСАТЬ_ГР, УДАЛИТЬ_ГР, ИЗМЕНИТЬ_ГР, ИЗМЕНИТЬ_ДОБАВИТЬ_ГР, ОЧИСТИТЬ_ГР",2538,1,1,0,17,17,0,15,True,True,False
+hc_jrn_havefields,ЕСТЬ_ПОЛЯ,374,1,0,1,5,5,3,10,True,False,True
+hc_jrn_images,Фото в журналах,3613,0,0,0,11,11,1,22,False,False,False
+hc_jrn_import,ИМПОРТ,2078,1,0,1,5,5,2,14,True,False,True
+hc_jrn_importrec,ИМПОРТ_ЗАПИСИ,987,2,0,0,4,4,1,17,True,False,False
+hc_jrn_incopy,ВНУТРИ_КОПИИ,400,1,0,1,2,1,0,8,True,False,True
+hc_jrn_infilter,ВНУТРИ_ФИЛЬТРА,278,1,0,0,2,1,0,7,True,False,False
+hc_jrn_ingroupselect,ГРУППОВОЙ_ВЫБОР,976,1,0,0,2,1,0,7,True,False,False
+hc_jrn_inmethod,ВНУТРИ_МЕТОДА,536,1,0,0,5,5,0,7,True,False,False
+hc_jrn_interminal,ВНУТРИ_ТЕРМИНАЛА,332,1,0,0,3,2,2,8,True,False,False
+hc_jrn_jrn,ЖУРНАЛ,212,1,0,0,1,1,1,8,True,False,False
+hc_jrn_key,КОД_АНАЛИТИКИ,581,1,0,1,2,2,1,9,True,False,True
+hc_jrn_last,ПОСЛЕДНЯЯ,58,0,0,1,0,0,0,1,False,False,True
+hc_jrn_legend,ЛЕГЕНДА,430,1,0,1,3,3,1,10,True,False,True
+hc_jrn_main,ОСНОВНАЯ,1681,1,0,1,7,7,2,13,True,False,True
+hc_jrn_main_exists,ОСНОВНАЯ_СУЩ,596,1,0,0,2,2,1,10,True,False,False
+hc_jrn_maincopy,ОСНОВНАЯ_КОПИЯ,1811,2,0,0,4,4,1,12,True,False,False
+hc_jrn_makelink,ПРОВЕСТИ,1172,1,0,0,2,1,0,11,True,False,False
+hc_jrn_mark,ПОДСВЕТКА,1356,1,1,1,5,5,0,15,True,True,True
+hc_jrn_minmax,"МИНИМУМ, МАКСИМУМ",999,1,0,1,3,2,0,8,True,False,True
+hc_jrn_name,НАЗВАНИЕ,1811,1,0,0,4,3,0,13,True,False,False
+hc_jrn_new,НОВАЯ,713,1,0,1,4,3,1,9,True,False,True
+hc_jrn_next,СЛЕДУЮЩАЯ,58,0,0,1,0,0,0,1,False,False,True
+hc_jrn_old,СТАРАЯ,1215,3,0,0,4,3,1,20,True,False,False
+hc_jrn_overridedelete,ОПЕРАЦИЯ_УДАЛЕНИЯ,582,1,0,1,3,3,0,9,True,False,True
+hc_jrn_overrideinsert,ОПЕРАЦИЯ_ДОБАВЛЕНИЯ,594,1,0,1,3,3,0,9,True,False,True
+hc_jrn_overridemodify,ОПЕРАЦИЯ_ИЗМЕНЕНИЯ,588,1,0,1,3,3,0,9,True,False,True
+hc_jrn_prev,ПРЕДЫДУЩАЯ,58,0,0,1,0,0,0,1,False,False,True
+hc_jrn_refresh,ОБНОВИТЬ,1013,0,0,1,3,3,1,11,False,False,True
+hc_jrn_refreshcontents,ОБНОВИТЬ_ОГЛАВЛЕНИЕ,290,1,0,0,1,1,0,6,True,False,False
+hc_jrn_refreshlist,ОБНОВИТЬ_СПИСОК,389,1,0,0,1,1,0,8,True,False,False
+hc_jrn_save,ЗАПИСАТЬ,1454,0,0,3,11,11,2,10,False,False,True
+hc_jrn_savedet,ЗАП_ДЕТАЛЬ,3666,2,0,4,14,10,4,22,True,False,True
+hc_jrn_savemain,ЗАП_ОСНОВНАЯ,497,1,0,0,2,2,0,8,True,False,False
+hc_jrn_saverecord,ЗАПИСЬ_СОХРАНЕНА,1370,1,0,1,1,0,0,12,True,False,True
+hc_jrn_search,НАЙТИ,1658,1,2,1,5,4,0,15,True,True,True
+hc_jrn_startedit,СТАРТ_ЗАПИСЬ,1327,1,0,0,6,4,2,13,True,False,False
+hc_jrn_store,СОХРАНИТЬ,878,2,0,0,0,0,0,13,True,False,False
+hc_jrn_sum,СУММА,565,1,0,0,0,0,0,8,True,False,False
+hc_jrn_timeron,ВКЛ_ТАЙМЕР,612,1,0,0,1,1,0,9,True,False,False
+hc_jrn_treeon,ВКЛ_ДЕРЕВО,305,1,0,0,2,2,0,7,True,False,False
+hc_jrn_update,ИЗМЕНИТЬ,629,1,0,0,3,3,0,11,True,False,False
+hc_jrn_updins,ИЗМЕНИТЬ_ДОБАВИТЬ,1015,1,0,0,1,1,0,11,True,False,False
+hc_jrn_updorins,ЗАПИСАТЬ_ДОБАВИТЬ,1188,0,0,2,10,10,3,9,False,False,True
+hc_jrn_usestyle,ПРИМЕНИТЬ_ВИД,1423,1,0,1,6,5,0,10,True,False,True
+hc_jrn_visible,ВИДИМОСТЬ,2060,1,0,1,5,4,0,20,True,False,True
+hc_jrn_visibledet,ВИДИМОСТЬ_ДЕТ,1083,1,0,0,2,1,0,12,True,False,False
+hc_jrn_visibleno,"ВИДИМОСТЬ_НЕТ, ВИДИМОСТЬ_ДА",456,1,0,0,1,1,1,9,True,False,False
+hc_jrn_wasadded,БЫЛО_ДОБАВЛЕНО,706,1,0,0,2,2,2,8,True,False,False
+hc_jrn_waschanged,БЫЛО_ИЗМЕНЕНО,697,1,0,0,2,1,1,8,True,False,False
+hc_jrn_wasdeleted,БЫЛО_УДАЛЕНО,685,1,0,0,2,1,1,8,True,False,False
+hc_jrn_zapfield,ЗАП_ПОЛЕ,624,1,0,0,4,4,3,11,True,False,False
+hc_jrnall,ЛЮБОЕ,784,1,0,0,9,5,2,11,True,False,False
+hc_jrnautolink,Условия связи,3570,5,0,2,7,7,3,21,True,False,True
+hc_jrnc,Агрегатные функции,2250,0,1,0,13,9,0,14,False,True,False
+hc_jrnc_all,Цикл Журнала : ВСЕГО,1634,2,0,1,9,6,2,11,True,False,True
+hc_jrnc_avg,Цикл Журнала : СРЕДНЕЕ,1249,2,0,1,7,4,2,10,True,False,True
+hc_jrnc_list,Цикл Журнала : СПИСОК,1402,2,0,1,7,4,2,10,True,False,True
+hc_jrnc_minmax,"Цикл Журнала : МИН, МАКС",1567,2,0,1,7,4,2,11,True,False,True
+hc_jrnc_regression,Цикл Журнала : Функции линейной регрессии,1147,0,1,0,3,2,2,5,False,True,False
+hc_jrnc_statistic,Цикл Журнала : Статистические функции,1456,2,1,1,5,2,2,11,True,True,True
+hc_jrnc_sum,Цикл Журнала : СУММА,1225,2,0,1,4,4,2,10,True,False,True
+hc_jrncondition,Выражения в запросах,4156,5,0,0,28,22,3,34,True,False,False
+hc_jrncycle_expression,Функция ВЫРАЖЕНИЕ в условии запроса,2694,3,0,1,6,6,2,18,True,False,True
+hc_jrncycle_var1,Примеры: выборка из одного журнала,2972,5,0,1,16,8,0,29,True,False,True
+hc_jrncycle_var4,Примеры: вычисление агрегатных функций,4635,6,0,0,19,4,0,36,True,False,False
+hc_jrncycle_var5,СОРТИРОВАТЬ,3954,6,0,0,14,9,0,26,True,False,False
+hc_jrncycle_var6,Примеры: Использование фильтров в условии,2962,7,0,1,7,5,1,22,True,False,True
+hc_jrncyclevar2,Примеры: выборка из двух связанных журналов,2814,2,0,0,11,10,2,23,True,False,False
+hc_jrncyclevar7,Примеры: выбор выражений,2112,4,0,0,19,10,0,26,True,False,False
+hc_jrncyclevisible,ВИДИМЫЕ,1207,1,0,0,4,3,1,9,True,False,False
+hc_jrndistinctfull,УНИК,787,1,0,0,2,2,1,7,True,False,False
+hc_jrndonothing,ЦИКЛ ПО ЖУРНАЛУ не производит никаких действий,955,4,0,0,2,1,0,9,True,False,False
+hc_jrnequal,"РАВНО, НЕ РАВНО",1831,2,0,0,1,1,1,13,True,False,False
+hc_jrnexists,СУЩ,849,2,0,1,4,3,2,9,True,False,True
+hc_jrngrid,Таблица редактора журнала,1745,1,0,0,13,11,2,14,True,False,False
+hc_jrnin,ИЗ,3866,5,0,1,12,10,1,26,True,False,True
+hc_jrnlinktype,Тип связки,3133,2,0,0,4,4,2,20,True,False,False
+hc_jrnmodifyselect,Модификаторы выборки,4863,5,0,1,16,10,1,25,True,False,True
+hc_jrnproc,Журналы-процедуры в цикле,4511,2,0,0,13,7,1,22,True,False,False
+hc_jrnselmenufail,Для добавления в меню у журнала должно быть одно индексное поле,714,0,0,0,3,3,0,2,False,False,False
+hc_jrnsingle,ЕДИНСТВЕННО,957,2,0,1,6,3,2,9,True,False,True
+hc_jrnskipfull,ПРОПУСК,1105,2,0,0,2,2,1,9,True,False,False
+hc_jrnsome,КАКОЕ_ТО,844,1,0,0,9,5,2,11,True,False,False
+hc_keywords,Ключевые слова,5181,0,1,0,112,110,2,7,False,True,False
+hc_keywords_and_functions_abc,Ключевые слова и функции от А до Я,10089,0,26,0,528,501,0,52,False,True,False
+hc_kw_after,ПОСЛЕ,213,0,0,0,2,2,1,3,False,False,False
+hc_kw_before,ПЕРЕД,213,0,0,0,2,2,1,3,False,False,False
+hc_kw_boolean,ЛОГИКА,23,0,0,0,1,1,1,1,False,False,False
+hc_kw_check,ПРОВЕРКА,1443,1,0,1,10,10,2,11,True,False,True
+hc_kw_cislo,ЧИСЛО,30,0,0,0,1,1,0,1,False,False,False
+hc_kw_conec_cicla,КОНЕЦ_ЦИКЛА,182,0,0,0,2,2,1,5,False,False,False
+hc_kw_conec_esli,КОНЕЦ_ЕСЛИ,173,0,0,0,1,1,0,4,False,False,False
+hc_kw_conec_func,КОНЕЦ_ФУНКЦИИ,327,0,0,0,3,3,1,5,False,False,False
+hc_kw_conec_with,КОНЕЦ_ДЛЯ,156,0,0,0,1,1,0,4,False,False,False
+hc_kw_const,КОНСТ,599,1,0,0,5,5,3,10,True,False,False
+hc_kw_constructor,КОНСТРУКТОР,197,0,0,0,5,5,1,5,False,False,False
+hc_kw_continue,ПРОДОЛЖИТЬ,376,1,0,0,1,1,1,7,True,False,False
+hc_kw_cursor,КУРСОР,26,0,0,0,1,1,0,1,False,False,False
+hc_kw_cycle,ЦИКЛ,2016,1,1,0,21,17,0,10,True,True,False
+hc_kw_cycle_cell,ЯЧЕЙКИ и ЯЧЕЙКИВ,2418,2,0,1,5,2,0,22,True,False,True
+hc_kw_cycle_definitions,ОПРЕДЕЛЕНИЯ,1117,1,0,0,6,5,1,13,True,False,False
+hc_kw_cycle_files,ФАЙЛЫ,872,1,0,0,5,4,2,11,True,False,False
+hc_kw_cycle_for,ДЛЯ,2183,3,0,1,12,4,0,26,True,False,True
+hc_kw_cycle_fromcell,ИЗ_ЯЧЕЙКИ,997,1,0,1,3,3,0,10,True,False,True
+hc_kw_cycle_fromjournal,ИЗ_ЖУРНАЛА,1185,1,0,0,4,3,1,10,True,False,False
+hc_kw_cycle_journal,ПО ЖУРНАЛУ,2865,0,0,0,86,46,23,37,False,False,False
+hc_kw_cycle_oborot,ОБОРОТЫ,3445,2,0,0,16,11,2,25,True,False,False
+hc_kw_cycle_sceta,СЧЕТА,1750,1,0,0,12,8,1,14,True,False,False
+hc_kw_cycle_topic,СТАТЬИ,808,1,0,0,6,3,1,12,True,False,False
+hc_kw_cycle_words,СЛОВА,868,1,0,1,5,4,3,13,True,False,True
+hc_kw_cyclefordetail,ДЕТАЛИ,2124,1,0,2,10,8,2,22,True,False,True
+hc_kw_cycleforfields,ПОЛЯ,1076,1,0,0,7,6,2,13,True,False,False
+hc_kw_cycleforvars,ПЕРЕМЕННЫЕ,1092,1,0,0,4,4,1,14,True,False,False
+hc_kw_cyclewhile,ПОКА,659,1,0,0,1,1,0,8,True,False,False
+hc_kw_da,ДА,29,0,0,0,1,1,1,1,False,False,False
+hc_kw_date,ДАТА,24,0,0,0,1,1,1,1,False,False,False
+hc_kw_dbf,БД,42,0,0,0,1,1,0,1,False,False,False
+hc_kw_dialog,ДИАЛОГ,1745,2,0,1,9,9,4,20,True,False,True
+hc_kw_emptydate,НЕТ_ДАТЫ,30,0,0,0,1,1,1,1,False,False,False
+hc_kw_enablecontrols,ИЗМЕНЕНИЕ,2413,1,0,1,14,14,4,11,True,False,True
+hc_kw_end,КОНЕЦ,374,1,0,0,1,1,1,7,True,False,False
+hc_kw_enddialog,КОНЕЦ_ДИАЛОГА,318,0,0,0,2,2,1,5,False,False,False
+hc_kw_endrecord,КОНЕЦ_ЗАПИСИ,172,0,0,0,2,2,0,4,False,False,False
+hc_kw_endtransaction,КОНЕЦ_ТРАНЗАКЦИИ,171,0,0,0,1,1,0,4,False,False,False
+hc_kw_endtry,КОНЕЦ_ПОПЫТКИ,162,0,0,0,1,1,0,4,False,False,False
+hc_kw_esli,ЕСЛИ,1344,1,0,0,1,1,0,32,True,False,False
+hc_kw_eto,ЭТО,71,0,0,0,1,1,0,2,False,False,False
+hc_kw_except,ИСКЛЮЧЕНИЕ,266,0,0,0,1,1,1,5,False,False,False
+hc_kw_execute,ВЫЧИСЛИТЬ,670,1,0,0,1,1,1,9,True,False,False
+hc_kw_exit,ВЫХОД,1264,2,0,0,2,2,2,12,True,False,False
+hc_kw_file,ФАЙЛ,35,0,0,0,1,1,0,1,False,False,False
+hc_kw_filter,ФИЛЬТР,56,0,0,0,3,3,3,1,False,False,False
+hc_kw_finally,ЗАВЕРШЕНИЕ,259,0,0,0,1,1,1,5,False,False,False
+hc_kw_font,ШРИФТ,18,0,0,0,1,1,0,1,False,False,False
+hc_kw_footer,ПОДВАЛ,1073,1,0,0,6,6,3,9,True,False,False
+hc_kw_forjournal,ДЛЯ_ЖУРНАЛА,67,0,0,0,1,1,0,1,False,False,False
+hc_kw_function,ФУНКЦИЯ,1133,1,0,0,14,14,2,20,True,False,False
+hc_kw_global,ГЛОБАЛ,136,0,0,0,2,2,1,5,False,False,False
+hc_kw_graphics,ДИАГРАММА,29,0,0,0,1,1,0,1,False,False,False
+hc_kw_i,И,35,0,0,0,1,1,0,1,False,False,False
+hc_kw_ili,ИЛИ,35,0,0,0,1,1,0,1,False,False,False
+hc_kw_in,ИЗ,508,1,0,0,1,1,1,10,True,False,False
+hc_kw_inache,ИНАЧЕ,218,0,0,0,1,1,1,5,False,False,False
+hc_kw_inacheesli,ИНАЧЕ_ЕСЛИ,276,0,0,0,1,1,1,5,False,False,False
+hc_kw_inherited,ИСХОДНАЯ,243,0,0,0,5,5,1,4,False,False,False
+hc_kw_inner,ВНУТР,356,0,0,0,6,6,0,4,False,False,False
+hc_kw_input,ВВЕСТИ,2961,2,0,1,5,5,0,15,True,False,True
+hc_kw_journal,ЖУРНАЛ,36,0,0,0,1,1,0,1,False,False,False
+hc_kw_loadsection,ЗАГРУЗКА,2966,3,0,0,22,17,3,20,True,False,False
+hc_kw_ne,НЕ,28,0,0,0,1,1,1,1,False,False,False
+hc_kw_nested,ВЛОЖ,676,0,0,0,6,6,0,9,False,False,False
+hc_kw_net,НЕТ,29,0,0,0,1,1,1,1,False,False,False
+hc_kw_object,ОБЪЕКТ,26,0,0,0,1,1,0,1,False,False,False
+hc_kw_operation,ОПЕРАЦИЯ,708,1,0,0,5,4,3,8,True,False,False
+hc_kw_perem,ПЕРЕМ,911,0,0,0,16,16,3,17,False,False,False
+hc_kw_pojournal,ЖУРНАЛУ,99,0,0,0,1,1,0,2,False,False,False
+hc_kw_poka,ПОКА,40,0,0,0,1,1,0,1,False,False,False
+hc_kw_raw,ДАННЫЕ,15,0,0,0,1,1,1,1,False,False,False
+hc_kw_record,ЗАПИСЬ,26,0,0,0,1,1,0,1,False,False,False
+hc_kw_replace,ВМЕСТО,232,0,0,0,5,5,1,3,False,False,False
+hc_kw_result,РЕЗУЛЬТАТ,583,1,0,0,2,2,1,5,True,False,False
+hc_kw_section,СЕКЦИЯ,26,0,0,0,1,1,0,1,False,False,False
+hc_kw_select,ВЫБРАТЬ,1504,1,0,0,10,10,2,17,True,False,False
+hc_kw_self,СВОЕ,529,1,0,0,3,3,1,5,True,False,False
+hc_kw_sets,МНОЖЕСТВО,39,0,0,0,2,2,2,1,False,False,False
+hc_kw_sql,SQL,68,0,0,0,2,2,0,1,False,False,False
+hc_kw_stop,СТОП,280,1,0,0,1,1,1,7,True,False,False
+hc_kw_stopall,СТОП_ВСЕ,749,0,0,1,3,3,2,12,False,False,True
+hc_kw_string,СТРОКА,23,0,0,0,1,1,1,1,False,False,False
+hc_kw_tab,ЗАКЛАДКА,1704,1,0,0,12,12,5,13,True,False,False
+hc_kw_timer,ТАЙМЕР,1163,1,0,0,2,2,0,7,True,False,False
+hc_kw_times,ВРЕМЯ,22,0,0,0,1,1,1,1,False,False,False
+hc_kw_tipperem,* (звездочка),40,0,0,0,1,1,1,1,False,False,False
+hc_kw_to,ТО,304,0,0,0,1,1,1,6,False,False,False
+hc_kw_transaction,ТРАНЗАКЦИЯ,2089,1,0,1,3,3,2,19,True,False,True
+hc_kw_try,ПОПЫТКА,2469,1,0,1,4,4,1,21,True,False,True
+hc_kw_type,ТИП,662,1,0,0,5,5,1,10,True,False,False
+hc_kw_use,ИСПОЛЬЗОВАТЬ,751,1,0,1,5,5,0,10,True,False,True
+hc_kw_web,ВЕБСЕРВЕР,25,0,0,0,1,1,0,1,False,False,False
+hc_kw_with,ДЛЯ,1051,1,0,1,4,4,0,13,True,False,True
+hc_kw_wizardnext,СЛЕДУЮЩАЯ,536,0,0,0,5,5,1,7,False,False,False
+hc_kw_wizardprev,ПРЕДЫДУЩАЯ,539,0,0,0,5,5,1,7,False,False,False
+hc_library_func,Библиотеки,1452,0,0,1,16,16,7,5,False,False,True
+hc_librarynotfound,Не найдена библиотека ...,169,0,0,0,1,1,0,1,False,False,False
+hc_licensedenied,Журнал ... не доступен в данной версии программы....,213,0,0,0,1,0,0,1,False,False,False
+hc_licjournal,Настроить лицензии,440,0,0,0,0,0,0,2,False,False,False
+hc_linknotfound,Операция не была проведена в бухгалтерии,225,0,0,0,1,1,0,1,False,False,False
+hc_linktopic,Связь бухгалтерских операций и документов в ЦИКЛе,1163,3,0,0,6,3,2,14,True,False,False
+hc_loadstorerules,Загрузка и сохранение полей записи в полях объекта,1663,0,0,0,11,11,2,9,False,False,False
+hc_lockerror,Невозможно выполнить операцию - одна или несколько записей заблокированы другими пользователями. Попробуйте повторить операцию позднее,546,0,0,0,2,1,0,3,False,False,False
+hc_masktoolong,Слишком длинная маска счета или статьи,82,0,0,0,2,2,0,1,False,False,False
+hc_menunotfound,Пункт меню ... не найден,186,0,0,0,2,1,0,2,False,False,False
+hc_modifierexists,Исходная функция ... уже имеет одну обработку ...,237,0,0,0,1,1,0,2,False,False,False
+hc_moreoneowners,Включаемые строки уже принадлежат более чем одной группе,1090,3,0,0,2,2,0,8,True,False,False
+hc_multilevelreports,Создание многоуровневых отчетов,2305,0,0,8,6,6,0,15,False,False,True
+hc_mustlinkforcursor,При групповом выборе из курсора должны быть заданы условия связи,129,0,0,0,3,3,0,1,False,False,False
+hc_needattribnum,Ожидался атрибут ячейки,200,0,0,0,4,4,0,1,False,False,False
+hc_needboolfunc,Ожидалась функция логического типа,253,1,0,0,1,1,0,2,True,False,False
+hc_needconcret,"Поле ... есть сразу в нескольких журналах. Необходимо конкретизировать, какое здесь использовать",910,3,0,0,2,2,0,6,True,False,False
+hc_needconcret3,Журнал ... встречается в выборке несколько раз,1415,3,0,0,7,6,0,9,True,False,False
+hc_needconcret4,Журнал ... встречается в выборке несколько раз. Необходимо конкретизировать ...,799,2,0,0,5,5,0,5,True,False,False
+hc_needexistident,Ожидалась ранее определенная переменная,214,1,0,0,1,1,0,2,True,False,False
+hc_needfuncselect,Ожидался параметр вида: ПЕРЕМ СТРОКА : <параметр>,143,1,0,0,1,1,0,2,True,False,False
+hc_needfuncwithoutparams,Ожидалась функция без параметров,149,1,0,0,1,1,0,2,True,False,False
+hc_needident,Ожидался идентификатор,375,0,0,0,0,0,0,5,False,False,False
+hc_needobjvar,Ожидалась переменная объектного типа,70,0,0,0,0,0,0,1,False,False,False
+hc_needoneparamfunc,Ожидалась функция с одним параметром,255,1,0,0,1,1,0,2,True,False,False
+hc_needprocedure,"Ожидалась функция, не возвращающая результат",140,1,0,0,1,1,0,2,True,False,False
+hc_needschemeerr,"Журнал ... имеет более одного вида. Необходимо указать, какой вид здесь использовать",373,0,0,0,0,0,0,2,False,False,False
+hc_needsimple,Ожидался простой идентификатор,230,0,0,0,0,0,0,1,False,False,False
+hc_needsimpletype,Ожидалось объявление простого типа,190,0,0,0,2,2,0,2,False,False,False
+hc_needtypeident,Ожидалось название типа,62,0,0,0,1,1,0,1,False,False,False
+hc_nestedcycle,Методики избавления от вложенных циклов,5194,15,0,1,3,0,0,38,True,False,True
+hc_nesteddefinenotsupported,Вложенные директивы условной компиляции не поддерживаются,178,1,0,0,1,1,0,2,True,False,False
+hc_nestedincrementerr,"Оператор "":"" указывается только у идентификаторов журналов",261,3,0,0,0,0,0,6,True,False,False
+hc_nestingincrement,"Оператор "":""",4473,5,0,0,19,19,1,30,True,False,False
+hc_newfile,Новый файл,206,0,0,0,2,2,1,3,False,False,False
+hc_nodefinerec,Запись не считывается полностью при выполнении цикла и не может использоваться таким образом,662,2,0,0,3,3,0,5,True,False,False
+hc_nodetail,У этой записи нет ...-ого объекта детализации,159,0,0,0,3,3,0,1,False,False,False
+hc_nodetailjournal,Журнал ... не имеет подчиненного журнала детализации,264,0,0,0,1,1,0,2,False,False,False
+hc_nomainjrn,Для объекта ... не определена главная запись,318,0,0,0,3,3,0,2,False,False,False
+hc_nonavigation,"Перемещение невозможно, так как журнал редактируется",339,0,0,0,5,5,0,2,False,False,False
+hc_nootherfields,"В цикле используются агрегатные функции, поэтому дополнительные поля ... считаны не будут",473,1,0,0,3,3,0,4,True,False,False
+hc_nosourceforfield,Недоступен источник данных для поля ...,278,0,0,0,2,2,0,2,False,False,False
+hc_notassignsection,Текущая позиция в секции не определена,114,0,0,0,1,1,0,1,False,False,False
+hc_notfoundcell,Ячейка ... не существует,984,2,0,0,2,2,0,5,True,False,False
+hc_notfoundindex,Координата ... не существует,900,2,0,0,8,8,0,5,True,False,False
+hc_notfoundrecord,В справочнике ... нет записи с ... равным ...,221,0,0,0,0,0,0,1,False,False,False
+hc_notgetmain,Невозможно получить основную запись,96,0,0,0,2,2,0,1,False,False,False
+hc_notmethodsforthis,Для переменной типа ... не определен метод ...,521,1,0,0,4,4,0,3,True,False,False
+hc_notopeneddbf,Нет открытого DBF-файла,231,0,0,0,7,7,0,2,False,False,False
+hc_notsaveafterlink,Переменная ... использована для установки связи,266,0,0,0,2,2,0,1,False,False,False
+hc_nouniquedetailjournal,Журнал ... имеет несколько подчиненных журналов детализации. Необходимо конкретизировать ...,307,0,0,0,3,3,0,2,False,False,False
+hc_numberassignlock,Невозможно установить номер документа в момент его использования,348,0,0,0,1,1,0,1,False,False,False
+hc_nuprovneedafterprov,Налоговая коррекция должна вызываться после проводки,188,0,0,0,3,2,0,1,False,False,False
+hc_obj_close,ЗАКРЫТЬ,258,1,0,0,0,0,0,7,True,False,False
+hc_obj_cursor,"Объект ""Курсор""",6711,3,1,0,34,17,0,27,True,True,False
+hc_obj_dbf,"Объект ""База данных""",2032,0,1,0,26,22,1,18,False,True,False
+hc_obj_file,"Объект ""Файл""",3405,1,2,0,33,22,0,30,True,True,False
+hc_obj_filtera,"Объект ""Фильтр""",5270,1,3,1,31,24,1,37,True,True,True
+hc_obj_font,"Объект ""Шрифт""",1760,2,2,0,16,10,2,18,True,True,False
+hc_obj_graphics,"Объект ""Диаграмма""",1260,1,2,0,11,7,0,10,True,True,False
+hc_obj_interface,ИНТЕРФЕЙС,412,1,0,0,1,0,0,7,True,False,False
+hc_obj_journ,"Объект ""Журнал""",9853,1,8,1,129,116,3,46,True,True,True
+hc_obj_object,"Объект ""Объект""",3315,0,2,2,20,13,2,27,False,True,True
+hc_obj_onevent,ВКЛ_СОБЫТИЕ,1509,1,0,2,4,4,0,15,True,False,True
+hc_obj_record,Создание своих объектов,3958,6,1,0,19,13,1,32,True,True,False
+hc_obj_section,"Объект ""Секция""",991,1,3,3,13,8,2,16,True,True,True
+hc_obj_sql,"Объект ""SQL""",1283,2,1,1,13,9,0,17,True,True,True
+hc_obj_version,ВЕРСИЯ_КОМПОНЕНТЫ,214,1,0,0,1,0,0,7,True,False,False
+hc_obj_web,"Объект ""Веб-сервер""",3877,2,3,0,13,10,0,18,True,True,False
+hc_object_example1,Импорт данных из Excel,1327,1,0,0,3,3,0,2,True,False,False
+hc_object_example2,Импорт данных из Paradox,3246,2,0,1,5,4,0,5,True,False,True
+hc_object_example3,Работа с базами данных Access,2175,1,0,0,4,3,0,2,True,False,False
+hc_object_example4,Работа с базами данных через SQL,1545,1,0,0,5,4,0,2,True,False,False
+hc_object_example5,Импорт данных из 1С,2365,1,0,0,3,3,0,2,True,False,False
+hc_object_example6,Работа с XML,1783,1,0,0,2,2,0,2,True,False,False
+hc_objects,Объекты,6765,8,2,0,52,46,0,43,True,True,False
+hc_objnotlocalorindex,Объект не является локальной или общей переменной,80,0,0,0,0,0,0,1,False,False,False
+hc_objonlyvarparam,Объект может быть только параметром-переменной,263,2,0,0,1,1,0,5,True,False,False
+hc_objsec_clear,ОБНУЛИТЬ,162,1,0,0,1,1,1,6,True,False,False
+hc_objsec_current,ВСЕГО,158,1,0,0,0,0,0,6,True,False,False
+hc_objtypeneed,Ожидался тип объекта,136,1,0,0,1,1,0,3,True,False,False
+hc_oldernotfound,Старый вариант записи не найден,182,0,0,0,1,1,0,1,False,False,False
+hc_ole_automation,Объекты Автоматизации (OLE Automation),4323,1,1,0,13,11,1,23,True,True,False
+hc_olefilenotfounderr,Файл ... не найден в базе данных,379,0,0,0,3,3,0,2,False,False,False
+hc_olefilewriteerr,Ошибка при записи файла ...,226,0,0,0,1,1,0,1,False,False,False
+hc_oleinvalidparamtypeerr,Недопустимый тип ... параметра ... или результата,270,0,0,0,2,2,0,1,False,False,False
+hc_olenotautomationservererr,Объект не является сервером автоматизации,291,0,0,0,2,1,0,3,False,False,False
+hc_oleobjectnamerequirederr,Необходимо указать имя объекта,104,0,0,0,1,1,0,1,False,False,False
+hc_oleobjectnotfounderr,Объект ... не найден,376,0,0,0,2,2,0,5,False,False,False
+hc_oleobjectnotinitializederr,Обращение к методу или полю неинициализированного объекта,388,1,0,0,2,2,0,2,True,False,False
+hc_osdnnu,ОСДН_НУ,372,0,0,1,2,1,0,3,False,False,True
+hc_ost_ids,Функции оборотов и остатков,27,0,0,0,1,1,0,1,False,False,False
+hc_otherfieldserr,"Чтобы использовать метод ... , необходимо включить соответствующую опцию в параметрах журнала",187,0,0,0,4,4,0,1,False,False,False
+hc_outputindlg,Поля вывода в форме,1321,0,2,9,6,6,0,28,False,True,True
+hc_packsetup,Настройка единиц измерения,294,0,0,0,0,0,0,3,False,False,False
+hc_param_ncolumn,парНомерКолонка,207,1,0,0,1,1,0,4,True,False,False
+hc_param_show_block,парПоказНедоступ,239,1,0,0,1,0,0,4,True,False,False
+hc_param_show_nazvscet,парПоказНазвСчетов,204,1,0,0,1,0,0,4,True,False,False
+hc_param_show_sumdoc,парПоказСумДок,187,1,0,0,1,0,0,4,True,False,False
+hc_param_show_user,парПоказПольз,199,1,0,0,1,0,0,4,True,False,False
+hc_param_showotcdate,парПоказОтчДату,288,1,0,0,1,1,0,4,True,False,False
+hc_param_showotcper,парПоказОтчПериод,315,1,0,0,1,1,0,4,True,False,False
+hc_paramcoordcolumn,парКоордКолонка,181,1,0,0,1,1,0,4,True,False,False
+hc_parameterunknown,Ожидалось выражение или агрегатная функция,730,3,0,0,3,2,0,6,True,False,False
+hc_paramfunc,Параметры функций,1950,0,0,0,15,13,2,10,False,False,False
+hc_paramfunc1,Параметры функций: Пример 1,869,0,1,6,0,0,0,16,False,True,True
+hc_paramfunc1_2,Разработчикам,735,0,0,0,21,21,0,25,False,False,False
+hc_paramfunc2,Параметры функций: Пример 2,333,0,1,4,0,0,0,10,False,True,True
+hc_params_bitmapheight,парВысотаРисунков,202,1,0,0,0,0,0,4,True,False,False
+hc_params_celledin,парЯчейкаЕдиницы,194,1,0,0,1,1,0,4,True,False,False
+hc_params_edin,парЕдиницы,162,1,0,0,1,1,0,4,True,False,False
+hc_params_expandgroup,парРаскрГоризГруппы,210,1,0,0,1,1,0,4,True,False,False
+hc_params_fixcols,парФиксКолонки,243,1,0,0,2,2,1,5,True,False,False
+hc_params_fullline,парСтрочное,176,1,0,0,1,1,0,4,True,False,False
+hc_params_rangewidths,парРавныеШирины,216,1,0,0,1,1,0,4,True,False,False
+hc_params_showoff,парПоказВыкл,162,1,0,0,1,0,0,4,True,False,False
+hc_paramshowtabs,парЗакладкиПоПериодам,317,1,0,1,1,1,0,5,True,False,True
+hc_paramstr,Параметры командной строки,6510,0,0,0,4,2,0,40,False,False,False
+hc_periodinrep,Работа с периодами в отчетах,1536,0,0,0,14,14,2,11,False,False,False
+hc_picksetup,Настройка выбора,5293,0,0,5,11,8,0,22,False,False,True
+hc_picksetupaccount,Настройка выбора счета,325,0,0,0,3,1,0,3,False,False,False
+hc_planfail,Невозможно задать план запроса,291,0,0,0,0,0,0,2,False,False,False
+hc_pr_archive,АРХИВ,734,1,0,0,5,4,3,11,True,False,False
+hc_pr_attrgroup,АТРИБУТЫГР и АТРИБУТЫВГР,904,0,0,0,8,5,0,15,False,False,False
+hc_pr_attrib,АТРИБУТЫ и АТРИБУТЫВ,4524,0,2,0,50,45,1,26,False,True,False
+hc_pr_blockdate,ДАТА_ЗАКР,974,1,0,1,4,1,1,15,True,False,True
+hc_pr_blockdate_2,ДАТА_ЗАКР_ПОЛЬЗОВАТЕЛЯ,763,1,0,0,2,1,1,14,True,False,False
+hc_pr_cell,ЯЧЕЙКА,3526,2,0,2,4,2,0,30,True,False,True
+hc_pr_cellh,ЯЧЕЙКАГОР,1145,1,0,1,3,2,2,12,True,False,True
+hc_pr_cellv,ЯЧЕЙКАВЕРТ,966,1,0,1,3,2,2,10,True,False,True
+hc_pr_clipboard,БУФЕР_ОБМЕНА,735,1,0,0,1,1,0,13,True,False,False
+hc_pr_currentfirm,ТЕК_ФИРМА,271,1,0,0,4,3,3,7,True,False,False
+hc_pr_currentnumber,ТЕК_НОМЕР,1622,1,0,1,7,6,3,14,True,False,True
+hc_pr_icon,ИКОНКА,657,1,0,1,7,6,0,14,True,False,True
+hc_pr_lasttab,ПОСЛЕДНЯЯ_ЗАКЛАДКА,752,1,0,0,3,3,1,9,True,False,False
+hc_pr_nusystem,СИСТЕМА_НАЛОГООБЛОЖЕНИЯ,1596,1,0,1,5,2,1,15,True,False,True
+hc_pr_onfirm,ВКЛ_ФИРМЫ,430,1,0,0,4,3,3,9,True,False,False
+hc_pr_params,ПАРАМЕТРЫ,1183,0,1,0,19,19,1,7,False,True,False
+hc_pr_printer,ПРИНТЕР,666,1,0,0,1,1,1,13,True,False,False
+hc_pr_profile,ПРОФИЛЬ,1813,1,0,1,6,6,2,19,True,False,True
+hc_pr_proiletemp,ПРОФИЛЬ_ВРЕМ,1840,1,0,1,5,5,1,19,True,False,True
+hc_pr_registry,РЕЕСТР,1060,1,0,1,2,2,1,13,True,False,True
+hc_pr_return,ВОЗВРАТ,2761,3,0,1,6,5,2,22,True,False,True
+hc_pr_returnv,ВОЗВРАТВ,2622,3,0,1,6,5,2,22,True,False,True
+hc_pr_saldo,САЛЬДО,993,1,0,0,4,3,1,11,True,False,False
+hc_pr_saldov,САЛЬДОВ,784,1,0,0,4,3,1,11,True,False,False
+hc_pr_tabs,ЗАКЛАДКА,1831,1,0,0,10,10,2,13,True,False,False
+hc_precision,Округление и точность,3095,3,0,0,10,9,2,19,True,False,False
+hc_precisiondifferent,"У параметра точность ..., у переменной точность .... При передаче параметра-переменной ...",411,1,0,0,1,1,0,2,True,False,False
+hc_primer_param,Примеры описаний параметров,835,0,0,0,3,3,0,14,False,False,False
+hc_profiler,Работа с профайлером,4097,1,1,2,1,1,0,20,True,True,True
+hc_programparamexists,Параметр ... уже задавался,308,1,0,0,2,2,0,2,True,False,False
+hc_programparamundef,Значение параметра ... не задано,555,3,0,0,0,0,0,7,True,False,False
+hc_protocolmain,Протокол действий,2625,0,0,1,12,0,0,9,False,False,True
+hc_provoddatedifferent,Попытка добавить проводку с другой датой ...,180,0,0,0,1,1,0,1,False,False,False
+hc_puthozbad,Функцию ЗАП_ОПЕР нельзя вызывать внутри функции журнала Проводки,177,0,0,0,3,3,0,1,False,False,False
+hc_queryplan,План запроса,1856,2,0,0,10,5,2,15,True,False,False
+hc_rangedocerror,Длина документа должна быть не больше ... символов,96,0,0,0,2,2,0,1,False,False,False
+hc_rangeerror,Для массива ... не определено значение для индекса ...,452,1,0,0,0,0,0,3,True,False,False
+hc_razdalbalvalue,"Возможные значения: ""Акт"",""Пас"",""А/П"",""З/Б""",275,0,0,0,1,1,0,5,False,False,False
+hc_readfileerr,Ошибка чтения из файла,172,0,0,0,2,2,0,1,False,False,False
+hc_readfiltererr,Ошибка чтения фильтра,98,0,0,0,1,1,0,1,False,False,False
+hc_recnotfound,Запись не найдена,802,0,0,0,4,4,0,2,False,False,False
+hc_recommendeddefault,Рекомендуется указывать значение по умолчанию для параметров,188,0,0,0,0,0,0,1,False,False,False
+hc_record_fromstring,ИЗ_СТРОКИ,290,1,0,0,2,2,1,8,True,False,False
+hc_record_tostring,В_СТРОКУ,224,1,0,0,3,3,1,7,True,False,False
+hc_recusivejafunc,Бесконечная рекурсия при вызове обработчика ...,364,0,0,0,2,2,0,2,False,False,False
+hc_referencefail,"Невозможно добавить условия ссылок из-за того, что журналы повторяются",756,2,0,0,0,0,0,5,True,False,False
+hc_rep_additionalparam,Опции,4364,0,0,0,8,6,0,24,False,False,False
+hc_rep_debuginfo,Отладочная информация,542,0,0,0,2,1,1,4,False,False,False
+hc_rep_event,Обработчики,5529,6,0,4,25,13,0,51,True,False,True
+hc_rep_paramcall,Вызов из отчетов,994,0,0,0,2,1,0,7,False,False,False
+hc_rep_paramcommon,Заголовок,1067,0,0,0,2,1,0,6,False,False,False
+hc_rep_prop,Параметры отчета,308,0,0,0,5,5,0,5,False,False,False
+hc_rep_sel,Выбор отчета,3166,0,0,2,11,5,0,19,False,False,True
+hc_replace,Замена строк,1839,0,0,0,1,1,1,15,False,False,False
+hc_reporteditor,Редактор отчетов,2284,0,0,1,11,9,2,17,False,False,True
+hc_reportincontext,Сформировать отчет в контексте,589,0,0,0,0,0,0,2,False,False,False
+hc_reportmask,Шаблон в отчетах,1452,3,0,0,3,0,0,10,True,False,False
+hc_reportnotfound,Отчет ... не существует,121,0,0,0,1,1,0,1,False,False,False
+hc_runerror,Ошибка выполнения конструкции ...,216,0,0,0,0,0,0,1,False,False,False
+hc_savecodeerror,Ошибка записи кода в файл,121,0,0,0,0,0,0,1,False,False,False
+hc_scetnotfound,В плане счетов не найден счет ...,200,0,0,0,0,0,0,1,False,False,False
+hc_schemenotfound,У журнала ... нет вида ...,247,0,0,0,5,4,0,1,False,False,False
+hc_search,Поиск строк,2455,0,0,1,1,1,1,23,False,False,True
+hc_searcherr,Ошибка поиска записи в журнале,113,0,0,0,2,2,0,1,False,False,False
+hc_secnotuse,Секция ввода ... нигде не используется,58,0,0,0,2,2,0,1,False,False,False
+hc_selectcontents,Вид журнала,1658,0,0,2,6,2,0,8,False,False,True
+hc_selectelement,Элементы редактора,1409,0,1,0,14,14,2,4,False,True,False
+hc_selectfield,Выбор полей,994,0,0,0,0,0,0,4,False,False,False
+hc_selectfile,Выбор файла,848,0,0,2,1,1,1,5,False,False,True
+hc_selectfunc,Подробное оглавление,402,0,0,0,0,0,0,3,False,False,False
+hc_separate,Разграничение доступа,3949,0,0,0,5,0,0,13,False,False,False
+hc_serverfunctions,Функции сервера,2198,1,0,0,11,10,3,64,True,False,False
+hc_sets,Множества,1806,0,0,1,7,7,1,9,False,False,True
+hc_setsnotfound,Множество ... либо его элемент ... не существуют,188,0,0,0,3,3,0,1,False,False,False
+hc_sortreport,СОРТИРОВАТЬ,3993,1,0,4,6,4,0,28,True,False,True
+hc_sourcefuncnotfound,Исходная функция ... не найдена,184,0,0,0,1,1,0,2,False,False,False
+hc_sourcefuncnotmatch,Исходная функция ... имеет другие параметры или тип результата,199,0,0,0,1,1,0,2,False,False,False
+hc_sourcetipexmpl,Пример типовой операции,1678,0,0,0,7,4,2,30,False,False,False
+hc_sql_current,ТЕКУЩАЯ,310,1,0,0,1,1,0,7,True,False,False
+hc_sql_eof,КОНЕЦ_ФАЙЛА,263,1,0,0,0,0,0,7,True,False,False
+hc_sql_fieldcount,ВСЕГО_ПОЛЕЙ,281,1,0,0,3,3,1,7,True,False,False
+hc_sql_fieldname,НАЗВ_ПОЛЯ,573,1,0,0,0,0,0,8,True,False,False
+hc_sql_first,ПЕРВАЯ,293,1,0,0,1,1,1,8,True,False,False
+hc_sql_fld,ПОЛЕ,470,1,0,0,1,1,0,8,True,False,False
+hc_sql_next,СЛЕДУЮЩАЯ,233,1,0,0,0,0,0,7,True,False,False
+hc_stackfail,Сбой стека функции,151,0,0,0,1,0,0,1,False,False,False
+hc_standartdefault,Стандарт оформления формульного раздела,5995,0,0,1,0,0,0,97,False,False,True
+hc_standartversion,"Версии ""Стандарт"" и ""Индивидуальная платформа""",2530,0,0,0,8,5,0,9,False,False,False
+hc_stdopnotfound,Типовая операция ... не существует,135,0,0,0,1,1,0,1,False,False,False
+hc_stopexecution,Расчет остановлен,116,0,0,0,0,0,0,1,False,False,False
+hc_strtointfail,Строку ... невозможно преобразовать в число,250,0,0,0,2,2,0,1,False,False,False
+hc_structure_inf2,Структура файла INF,1192,0,0,1,3,2,2,9,False,False,True
+hc_subqrandaggregate,Если в цикл входят одновременно и агрегатные функции и подзапросы без агрегатных функций...,143,0,0,0,0,0,0,1,False,False,False
+hc_subqueryfull,Подзапросы,2937,2,0,0,17,12,2,18,True,False,False
+hc_sysstructure,Структура системных таблиц,3768,0,3,0,0,0,0,8,False,True,False
+hc_system_ini,Информация о партнере,895,0,0,0,3,3,2,10,False,False,False
+hc_top,Типовые операции,1886,0,0,1,8,6,2,9,False,False,True
+hc_topicnotfound,Статья учета ... не найдена,165,0,0,0,3,3,0,1,False,False,False
+hc_topstruc,Структура библиотеки типовых операций,2334,0,0,1,11,8,1,18,False,False,True
+hc_transaction,Транзакции,4894,1,0,0,8,8,0,15,True,False,False
+hc_transfererror,Ошибка при передаче параметров функции,151,0,0,0,1,0,0,1,False,False,False
+hc_treeoption,Вид дерева,4012,3,0,0,5,5,1,23,True,False,False
+hc_trnformatfunc,Ожидалась функция вида ...,858,1,0,0,1,1,0,5,True,False,False
+hc_typefunc,Тип результата функции,1466,3,0,0,3,3,0,10,True,False,False
+hc_types,Описание типов,1204,0,3,0,41,41,1,15,False,True,False
+hc_unabletodelete,Ошибка удаления записи,224,0,0,0,2,2,0,1,False,False,False
+hc_unabletoread,Невозможно считать запись,230,0,0,0,3,3,0,1,False,False,False
+hc_unabletowrite,Невозможно записать в DBF-файл,223,0,0,0,5,5,0,1,False,False,False
+hc_uncompletestring,"Незаконченная строка - ожидался символ """,382,2,0,0,0,0,0,5,True,False,False
+hc_undefineddbffield,В DBF-файле нет поля ...,132,0,0,0,1,1,0,1,False,False,False
+hc_undefinederror,Непредвиденная ошибка,226,0,0,0,1,0,0,1,False,False,False
+hc_undefinedoperfortype,Недопустимая операция для переменных типа ...,614,1,1,0,6,4,0,4,True,True,False
+hc_unknown_ident,Неизвестный идентификатор ...,301,0,0,0,0,0,0,4,False,False,False
+hc_unknownattr,Неизвестный атрибут ячейки или строки,76,0,0,0,1,1,0,1,False,False,False
+hc_unknownclass,"Неизвестный тип, класс, операция ...",198,0,0,0,1,0,0,1,False,False,False
+hc_unknownfldormethod,Неизвестное поле или метод ...,190,1,0,0,0,0,0,3,True,False,False
+hc_unknowngrapha,Неизвестная графа ...,251,1,0,0,1,1,0,3,True,False,False
+hc_unknownoperation,Неизвестная операция над ячейками,64,0,0,0,0,0,0,1,False,False,False
+hc_unknowntype,Переменные неопределенного типа,1215,1,0,1,3,3,1,6,True,False,True
+hc_unusedlib,Подключение библиотеки ... не требуется,245,0,0,0,4,4,0,1,False,False,False
+hc_usedfunction,Есть вызов функции ...,196,0,0,0,0,0,0,1,False,False,False
+hc_user_constructor,Конструкторы,2008,2,1,3,13,13,1,21,True,True,True
+hc_user_methods,Методы объектов,2409,0,1,4,14,14,1,33,False,True,True
+hc_userkeywordspair,Пользовательские пары операторов,403,1,0,0,0,0,0,5,True,False,False
+hc_usernotfound,Пользователь ... не существует,234,0,0,0,2,1,0,1,False,False,False
+hc_userreportparam,Создание собственных входных параметров,4568,2,1,1,18,17,2,26,True,True,True
+hc_usertypes,Объявление пользовательских типов,1574,1,0,0,7,7,1,11,True,False,False
+hc_uses,Подключение библиотеки,2053,4,0,0,10,10,1,15,True,False,False
+hc_usingfields,Список используемых полей,1354,0,1,4,6,6,1,13,False,True,True
+hc_variablemaybeundefined,Значение переменной ... может быть не определено,688,2,0,0,0,0,0,4,True,False,False
+hc_variablenotused,"Переменной ... было присвоено значение, которое нигде не используется",928,2,0,0,1,1,0,4,True,False,False
+hc_variables,Переменные,1601,2,0,0,12,12,5,15,True,False,False
+hc_varinprocparam,Поля журнала ... не могут использоваться в параметрах журнала-процедуры,970,2,0,0,2,2,1,6,True,False,False
+hc_views,Работа с видами,3159,0,1,2,10,8,5,9,False,True,True
+hc_web_getfile,ПОЛУЧИТЬ_ФАЙЛ,2209,1,1,0,0,0,0,14,True,True,False
+hc_web_reqheaders,ЗАПРОС_ЗАГОЛОВКИ,655,1,0,0,0,0,0,9,True,False,False
+hc_web_reqparams,ЗАПРОС_ПАРАМЕТРЫ,1521,1,0,0,0,0,0,9,True,False,False
+hc_willsubquery,"Необходимо или указать модификатор выборки «!» у итерационной переменной цикла, или ...",574,2,0,0,2,2,0,7,True,False,False
+hc_winjafunc,Функции журнала,1020,0,0,1,5,4,0,11,False,False,True
+hc_work_editor,Функции для работы с редактором,31,0,0,0,1,1,0,1,False,False,False
+hc_writefileerr,Невозможно записать в файл открытый на чтение,210,0,0,0,5,5,0,2,False,False,False
+hc_wrongmethodfilterr,Метод ... не применяется для сложного фильтра,299,2,0,0,1,1,0,4,True,False,False
+hc_yellowmaybe,"В графу ... что-то заносилось, возможно стоит сделать ее желтой",235,0,0,0,1,1,0,1,False,False,False
+hf_if_calcstr,ВЫРАЖЕНИЕ_СТР,655,1,0,0,2,2,1,10,True,False,False

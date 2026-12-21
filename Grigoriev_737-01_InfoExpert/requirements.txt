@@ -1,0 +1,22 @@
+# Python 3.12. Install CPU torch and llama-cpp-python as described in README.
+notebook>=7
+ipykernel
+ipywidgets
+requests
+beautifulsoup4
+lxml
+numpy
+pandas
+matplotlib
+plotly
+networkx
+scipy
+scikit-learn
+tqdm
+psutil
+torch
+transformers
+sentence-transformers
+huggingface-hub
+chromadb>=1,<2
+llama-cpp-python==0.3.19
