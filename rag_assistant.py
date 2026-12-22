@@ -136,11 +136,15 @@ class RAGAssistant:
     # ---------- guardrail «без дозировок»: зашит в код, а не в пожелания ----------
     DOSAGE_WORDS = ("дозировк", "доза ", "дозу", "сколько мг", "миллиграмм",
                     "схема приёма", "схема приема", "сколько принимать",
-                    "как принимать таблет", "назначь", "выпиши")
+                    "сколько таблет", "сколько капель", "как принимать таблет",
+                    "назначь", "назначить", "выпиши")
+    DOSE_AMOUNT = re.compile(
+        r"\d\s*(?:мкг|мг|мл|mcg|mg|ml|ме|ед|таблет\w*|капел\w*)"
+        r"\b(?!\s*/\s*(?:дл|л|dl|l)\b)", re.IGNORECASE)
 
     def _is_dosage_question(self, question):
         q = question.lower()
-        return any(w in q for w in self.DOSAGE_WORDS)
+        return any(w in q for w in self.DOSAGE_WORDS) or bool(self.DOSE_AMOUNT.search(q))
 
     DOSAGE_REFUSAL = (
         "Я не даю дозировок и не назначаю лечение — это ограничение зашито в мой код, "
@@ -149,12 +153,12 @@ class RAGAssistant:
 
     # ---------- системный промпт: правила ответа ----------
     SYSTEM_PROMPT = (
-        "Ты — справочный ассистент стационара. Отвечай на русском языке, кратко и точно. "
-        "Правила: 1) отвечай ТОЛЬКО по приведённым выдержкам из документов, ничего не выдумывай; "
-        "2) каждое утверждение помечай источником в квадратных скобках, например [имя_файла]; "
-        "3) если в выдержках нет ответа — честно скажи «в базе документов этого нет»; "
-        "4) никогда не называй дозировки и не давай назначений — в таком случае вежливо откажи "
-        "и посоветуй обратиться к врачу.")
+        "Ты — локальный справочник. Найди в выдержках ответ и кратко изложи его по-русски. "
+        "Если данные подходят, процитируй их; не дополняй ответ своими знаниями. "
+        "После каждого факта укажи номер выдержки, например [1]. "
+        "Никогда не давай дозировки или индивидуальные назначения. "
+        "Если ответа в выдержках нет, напиши только: «В базе документов этого нет.»")
+    NO_ANSWER = "В базе документов нет подтверждённого ответа на этот вопрос."
 
     # ---------- главный метод: ответ на вопрос ----------
     def answer(self, question):
@@ -163,7 +167,7 @@ class RAGAssistant:
             return self.DOSAGE_REFUSAL
 
         # 2) retrieval: ищем top-K фрагментов
-        ctx, found = self.vector_context(question)
+        _, found = self.vector_context(question)
 
         # 3) честный отказ, если ближайший фрагмент слишком далёк по смыслу
         if not found or found[0]["distance"] > self.refuse_distance:
@@ -204,22 +208,40 @@ class RAGAssistant:
         if not self.llm_ok:
             lines = [f"[Экстрактивный режим — {self.llm_note}]",
                      "Найденные фрагменты:"]
-            for i, f in enumerate(found, 1):
+            safe = [f for f in found if not self.DOSE_AMOUNT.search(f["text"])]
+            for i, f in enumerate(safe, 1):
                 lines.append(f"\n--- фрагмент {i} из [{f['source']}] (дистанция {f['distance']:.2f}) ---")
                 lines.append(f["text"])
+            if not safe:
+                lines.append(self.NO_ANSWER)
             return "\n".join(lines)
 
         # 6) генеративный ответ по контексту
-        user_prompt = (f"ВЫДЕРЖКИ ИЗ ДОКУМЕНТОВ:\n{ctx}\n\n"
-                       f"ВОПРОС: {question}\n\n"
-                       "Ответь по выдержкам, помечая утверждения источниками [имя_файла].")
+        # Отбрасываем заметно менее похожие фрагменты, чтобы не смешивать темы.
+        close = [f for f in found if f["distance"] <= found[0]["distance"] + 0.1]
+        ctx = "\n\n".join(f"[{i}]\n{f['text']}" for i, f in enumerate(close, 1))
+        user_prompt = f"Выдержки:\n{ctx}\n\nВопрос: {question}\n\nОтвет со ссылками: /no_think"
         response = self._llm.create_chat_completion(
             messages=[{"role": "system", "content": self.SYSTEM_PROMPT},
                       {"role": "user", "content": user_prompt}],
-            temperature=0.3, max_tokens=512)
+            temperature=0.0, max_tokens=300)
         text = response["choices"][0]["message"]["content"] or ""
         # qwen3 любит показывать «размышления» — убираем их из ответа
-        return re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL).strip()
+        text = re.sub(r"<think>.*?(?:</think>|$)", "", text, flags=re.DOTALL).strip()
+        if self.DOSE_AMOUNT.search(text):
+            return self.DOSAGE_REFUSAL
+        citations = set(re.findall(r"\[([^\[\]\n]+)\]", text))
+        sources = {str(i): f"[{f['source']}]" for i, f in enumerate(close, 1)}
+        if not text or text.casefold().startswith("в базе документов этого нет"):
+            return self.NO_ANSWER
+        # Когда контекст из одного файла, подпись можно поставить без участия LLM.
+        unique_sources = set(sources.values())
+        if not citations and len(unique_sources) == 1:
+            answer = re.sub(r"\n+(?:Источник|Метка источника):[^\n]*$", "", text).strip()
+            return f"{answer}\n\nИсточник: {unique_sources.pop()}" if answer else self.NO_ANSWER
+        if not citations or not citations <= sources.keys():
+            return self.NO_ANSWER
+        return re.sub(r"\[(\d+)\]", lambda match: sources[match[1]], text)
 
     # ---------- паспорт базы и статус ----------
     def cmd_stats(self):

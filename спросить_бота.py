@@ -22,7 +22,7 @@ from rag_assistant import RAGAssistant
 
 
 def main():
-    bot = RAGAssistant()          # qwen3:4b; если 8 ГБ ОЗУ тесно — RAGAssistant(model_name="qwen3:1.7b")
+    bot = RAGAssistant(model_name=os.environ.get("RAG_MODEL", "qwen3:4b"))
     print(bot.cmd_stats())
 
     # режим одного вопроса: python спросить_бота.py "вопрос"
