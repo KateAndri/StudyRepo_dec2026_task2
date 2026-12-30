@@ -1,0 +1,14 @@
+# окружение и кэши Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# векторная база собирается локально скриптом build_vector_db.py
+chroma_db/
+
+# скачанные GGUF-модели (кэш Hugging Face)
+*.gguf
+
+# Локальные веса MiniLM и Qwen3
+models/
